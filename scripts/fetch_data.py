@@ -121,14 +121,21 @@ def fetch_all(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
     tickers = load_universe_tickers(settings, repo_root)
     errors: list[str] = []
 
-    histories = fetch_price_history(tickers, errors)
-
+    # Fundamentals (per-ticker .info, needs a crumb/session) must run before the
+    # bulk price-history download below: that one `yf.download()` call issues a
+    # request per ticker and, at this universe's size, reliably exhausts/poisons
+    # the crumb session for the rest of the process -- every subsequent `.info`
+    # call then 401s for the remainder of the run. Fetching fundamentals first
+    # avoids that; order matters here even though neither step logically depends
+    # on the other.
     fundamentals: dict[str, dict[str, Any]] = {}
     for ticker in tickers:
         data = fetch_fundamentals(ticker, cache_dir, max_age_days, errors)
         if data is not None:
             fundamentals[ticker] = data
         time.sleep(0.25)  # be polite to Yahoo's endpoint, reduce throttling risk
+
+    histories = fetch_price_history(tickers, errors)
 
     prices: dict[str, float] = {}
     for ticker, df in histories.items():
