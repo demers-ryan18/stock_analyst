@@ -1,48 +1,27 @@
 {
   "status": "active",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "cash": 96.27,
-  "total_value": 3416.335613550329,
+  "total_value": 3380.298160041213,
   "holdings": [
-    {
-      "ticker": "DUOL",
-      "shares": 2.9183,
-      "cost_basis_per_share": 127.51,
-      "price": 166.3800048828125,
-      "value": 485.54676824951173,
-      "return_pct": 0.30483887446327734,
-      "pct_of_portfolio": 0.14212502024791443,
-      "position_cap_usage_pct": 0.9475001349860962,
-      "near_position_cap": true,
-      "sector": "Technology",
-      "thesis": "TRIMMED (opportunity-bucket cap, not fundamentals): DUOL's market cap fell to ~$7.85B, newly below the $10B opportunity_market_cap_threshold, pulling it into the opportunity-tier bucket alongside INOD/AVAV/UPST/ONDS/LUNR/KTOS/SATL/THRM and pushing combined opportunity exposure to 20.42% of portfolio, over the 20% opportunity_bucket_max_pct cap. Trimmed DUOL -- the bucket's largest position and already the largest holding overall -- by 0.15 shares (~$25) to bring the bucket back to ~19.7%. No new DUOL-specific news found dated 12/10-12/11; EARNINGS_DECLINING flag remains the known Max-tier-sunset/AI-reinvestment story, not operational deterioration. Return rose to +30.5% (from +23.6% on 12/10). Position ~14.2% post-trim, still under the 15% cap.",
-      "fundamentals": {
-        "trailingPE": 55.092716,
-        "forwardPE": 21.61439,
-        "revenueGrowth": 0.137,
-        "earningsGrowth": -0.909,
-        "marketCap": 7849519104
-      },
-      "opportunity_tier": true
-    },
     {
       "ticker": "AMZN",
       "shares": 1.9219,
       "cost_basis_per_share": 260.16,
-      "price": 252.38999938964844,
-      "value": 485.0683398269653,
-      "return_pct": -0.029866238508423997,
-      "pct_of_portfolio": 0.14198497884781053,
-      "position_cap_usage_pct": 0.9465665256520702,
+      "price": 253.27999877929688,
+      "value": 486.77882965393064,
+      "return_pct": -0.02644526914476918,
+      "pct_of_portfolio": 0.14400470213195507,
+      "position_cap_usage_pct": 0.9600313475463672,
       "near_position_cap": true,
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no new AMZN-specific news found dated 12/10-12/11; most recent confirmed items (12/8 Stifel coverage initiation, 12/2 Leo satellite investment) already predate this window. Return improved to -3.0% (from -3.9% on 12/10). Position ~14.2%, still under the 15% cap.",
+      "thesis": "HOLD: no new AMZN-specific news found dated 12/11-12/14; the recent price drift tracks a broad market/tech selloff rather than any company-specific development. Return improved to -2.6% (from -3.0% on 12/11). Position ~14.4%, still under the 15% cap.",
       "fundamentals": {
-        "trailingPE": 20.07876,
-        "forwardPE": 23.08864,
+        "trailingPE": 20.149563,
+        "forwardPE": 23.170057,
         "revenueGrowth": 0.121,
         "earningsGrowth": -0.031,
-        "marketCap": 2729127968768
+        "marketCap": 2738751537152
       },
       "opportunity_tier": false
     },
@@ -50,41 +29,62 @@
       "ticker": "GOOGL",
       "shares": 1.7771,
       "cost_basis_per_share": 337.63,
-      "price": 268.8500061035156,
-      "value": 477.7733458465576,
-      "return_pct": -0.20371410685212918,
-      "pct_of_portfolio": 0.1398496517589047,
-      "position_cap_usage_pct": 0.9323310117260314,
+      "price": 266.5899963378906,
+      "value": 473.7570824920654,
+      "return_pct": -0.21040785375147164,
+      "pct_of_portfolio": 0.1401524540327204,
+      "position_cap_usage_pct": 0.9343496935514694,
       "near_position_cap": true,
       "sector": "Communication Services",
-      "thesis": "HOLD: no new GOOGL-specific thesis-altering news found dated 12/10-12/11 (checked and ruled out a stale June 2026 Shazeer-departure headline resurfacing in search, plus no new Waymo-recall date). Known EARNINGS_DECLINING flag remains the standing Q3 capex/equity-markdown story. Return deepened to -20.4% (from -19.4% on 12/10). Position ~14.0%, still under the 15% cap.",
+      "thesis": "HOLD: no new GOOGL-specific fundamental news found dated 12/11-12/14 -- the 12/11 ~1.1% share dip traced to broad AI-infrastructure-cost jitters (Nscale pausing an Anthropic-linked data center build), a sector-wide move, not an Alphabet-specific catalyst, so it doesn't change the standing EARNINGS_DECLINING (Q3 capex/equity-markdown) thesis. Capex guidance ($180-190B) unchanged. Return deepened slightly to -21.0% (from -20.4% on 12/11). Position ~14.0%, still under the 15% cap.",
       "fundamentals": {
-        "trailingPE": 14.194826,
-        "forwardPE": 17.449646,
+        "trailingPE": 13.921149,
+        "forwardPE": 17.30296,
         "revenueGrowth": 0.247,
         "earningsGrowth": -0.262,
-        "marketCap": 3305241837568
+        "marketCap": 3277457195008
       },
       "opportunity_tier": false
+    },
+    {
+      "ticker": "DUOL",
+      "shares": 2.9183,
+      "cost_basis_per_share": 127.51,
+      "price": 161.39999389648438,
+      "value": 471.0136021881103,
+      "return_pct": 0.2657830279702327,
+      "pct_of_portfolio": 0.13934084506390634,
+      "position_cap_usage_pct": 0.928938967092709,
+      "near_position_cap": true,
+      "sector": "Technology",
+      "thesis": "HOLD, thesis strengthened: no negative news, and NEW positive catalyst dated 12/11 -- JPMorgan upgraded to Overweight (PT raised $155->$200) and Jefferies raised its target to $220 (from $210, still Hold), both pushing back against the standing EARNINGS_DECLINING (Max-tier-sunset/AI-reinvestment) narrative. Return rose to +26.6% (from +23.6%-equivalent area on 12/11, improved). Position ~13.9%, opportunity bucket at 19.31% -- both under their respective 15%/20% caps this run, no trim needed.",
+      "fundamentals": {
+        "trailingPE": 53.443707,
+        "forwardPE": 20.967438,
+        "revenueGrowth": 0.137,
+        "earningsGrowth": -0.909,
+        "marketCap": 7614571008
+      },
+      "opportunity_tier": true
     },
     {
       "ticker": "XOM",
       "shares": 2.7512,
       "cost_basis_per_share": 159.93,
-      "price": 152.5399932861328,
-      "value": 419.6680295288086,
-      "return_pct": -0.04620775785573185,
-      "pct_of_portfolio": 0.12284156974047424,
-      "position_cap_usage_pct": 0.8189437982698282,
+      "price": 151.22999572753906,
+      "value": 416.06396424560546,
+      "return_pct": -0.054398826189338736,
+      "pct_of_portfolio": 0.1230849897100594,
+      "position_cap_usage_pct": 0.8205665980670628,
       "near_position_cap": false,
       "sector": "Energy",
-      "thesis": "HOLD: no new XOM-specific news found dated 12/10-12/11 (checked and ruled out a stale 2024 Kazakhstan jury-verdict headline resurfacing in search); the 12/1 FY2027 capex guidance ($28-30B) and $20B buyback plan remain the latest substantive items. Return swung to -4.6% (from +0.7% on 12/10) -- reads as broader market/oil-price action given the absence of any company-specific catalyst, not a fundamental change. Position ~12.3%.",
+      "thesis": "HOLD: the one new development this window is sector-wide, not XOM-specific -- WTI crude fell ~5-6% on 12/11 after an Israeli leadership change fed Iran-de-escalation hopes, pulling XOM/CVX down together (their worst one-day drop since April 2025) on broad oil-price action rather than any XOM fundamental deterioration. Consistent with this portfolio's standing practice of not acting on sector/macro beta alone, held unchanged; flagging the oil-price move as a watch item for the next run. Return deepened to -5.4% (from -4.6% on 12/11). Position ~12.3%.",
       "fundamentals": {
-        "trailingPE": 15.645127,
-        "forwardPE": 12.317566,
+        "trailingPE": 15.558641,
+        "forwardPE": 12.297081,
         "revenueGrowth": 0.326,
         "earningsGrowth": 1.114,
-        "marketCap": 622244593664
+        "marketCap": 616900788224
       },
       "opportunity_tier": false
     },
@@ -92,20 +92,20 @@
       "ticker": "VRT",
       "shares": 1.3468,
       "cost_basis_per_share": 323.17,
-      "price": 172.2899932861328,
-      "value": 232.04016295776367,
-      "return_pct": -0.46687504011469877,
-      "pct_of_portfolio": 0.06792077512449737,
-      "position_cap_usage_pct": 0.4528051674966492,
+      "price": 170.5800018310547,
+      "value": 229.73714646606444,
+      "return_pct": -0.47216634640884153,
+      "pct_of_portfolio": 0.06796357468752504,
+      "position_cap_usage_pct": 0.4530904979168336,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new VRT-specific news found dated 12/10-12/11 beyond the already-known 12/1 10-year-anniversary release and the UtilityInnovation Group (~$1.45B)/King Environmental Services acquisitions. Return improved slightly to -46.7% (from -47.3% on 12/10, within noise). Position ~6.8%.",
+      "thesis": "HOLD, still past stop-loss: no new VRT-specific news found dated 12/11-12/14; all located items (UtilityInnovation Group acquisition close, SmartIT AI architecture, Solenis cooling partnership) predate the window. Fundamentals remain strong (revenue growth +61.2%, earnings growth +91.2%). Return essentially flat at -47.2%. Position ~6.8%.",
       "fundamentals": {
-        "trailingPE": 32.20374,
-        "forwardPE": 17.449085,
+        "trailingPE": 31.884113,
+        "forwardPE": 17.275902,
         "revenueGrowth": 0.612,
         "earningsGrowth": 0.912,
-        "marketCap": 66342055936
+        "marketCap": 65683607552
       },
       "opportunity_tier": false
     },
@@ -113,20 +113,20 @@
       "ticker": "AFRM",
       "shares": 3.2885,
       "cost_basis_per_share": 69.94,
-      "price": 66.16999816894531,
-      "value": 217.60003897857666,
-      "return_pct": -0.053903371905271454,
-      "pct_of_portfolio": 0.06369398782587465,
-      "position_cap_usage_pct": 0.42462658550583104,
+      "price": 64.58999633789062,
+      "value": 212.40420295715333,
+      "return_pct": -0.0764941901931566,
+      "pct_of_portfolio": 0.06283593721642698,
+      "position_cap_usage_pct": 0.4189062481095132,
       "near_position_cap": false,
       "sector": "Financial Services",
-      "thesis": "HOLD: no new AFRM-specific news found dated 12/10-12/11 beyond the same still-unconfirmed/unescalated Walmart-backed \"One\" BNPL competitive note (Mizuho continues to call the concern overblown). Return improved to -5.4% (from -11.9% on 12/10). Position ~6.4%.",
+      "thesis": "HOLD, thesis improving: NEW positive catalysts dated 12/10-12/11 -- FDIC approved deposit insurance for Affirm Bank's Nevada ILC charter (targeting FY2028 opening), and the stock jumped ~7-8% on 12/11 after an RBC upgrade to Outperform (PT $96, from $83) plus Wells Fargo naming AFRM to its \"Fab Five of Fintech\" (Overweight, $96 PT). The Walmart-backed \"One\" BNPL competitive note remains unconfirmed/unescalated. Return improved to -7.7% (from -5.4% on 12/11). Position ~6.3%.",
       "fundamentals": {
-        "trailingPE": 11.670194,
-        "forwardPE": 13.551262,
+        "trailingPE": 11.194107,
+        "forwardPE": 13.227686,
         "revenueGrowth": 0.352,
         "earningsGrowth": 1.014,
-        "marketCap": 22432552960
+        "marketCap": 21896910848
       },
       "opportunity_tier": false
     },
@@ -134,20 +134,20 @@
       "ticker": "LLY",
       "shares": 0.1379,
       "cost_basis_per_share": 1160.0,
-      "price": 1374.8599853515625,
-      "value": 189.59319197998047,
-      "return_pct": 0.1852241253030711,
-      "pct_of_portfolio": 0.05549606754909866,
-      "position_cap_usage_pct": 0.36997378366065775,
+      "price": 1363.3499755859375,
+      "value": 188.00596163330079,
+      "return_pct": 0.17530170309132542,
+      "pct_of_portfolio": 0.05561815932562842,
+      "position_cap_usage_pct": 0.3707877288375228,
       "near_position_cap": false,
       "sector": "Healthcare",
-      "thesis": "HOLD: no new LLY-specific news found dated 12/10-12/11; the 12/7 TRIUMPH-5 retatrutide readout and 12/7 Innovation Day remain the latest substantive items, both already reflected in the prior review. Return essentially flat at +18.5% (from +18.1% on 12/10). Position ~5.6%.",
+      "thesis": "HOLD, thesis reinforced: NEW positive catalyst dated 12/11 -- FDA approved Foundayo (orforglipron) for type 2 diabetes (already approved for obesity since April 2026), with the three largest US PBMs covering the new indication; builds directly on the 12/7 TRIUMPH-5/Innovation Day news. Return improved to +17.5% (from +18.5% on 12/11, within noise). Position ~5.6%.",
       "fundamentals": {
-        "trailingPE": 44.623825,
-        "forwardPE": 26.984919,
+        "trailingPE": 44.250244,
+        "forwardPE": 26.715385,
         "revenueGrowth": 0.386,
         "earningsGrowth": 0.163,
-        "marketCap": 1224649736192
+        "marketCap": 1214397153280
       },
       "opportunity_tier": false
     },
@@ -155,20 +155,20 @@
       "ticker": "DDOG",
       "shares": 0.7148,
       "cost_basis_per_share": 223.84,
-      "price": 165.35000610351562,
-      "value": 118.19218436279297,
-      "return_pct": -0.26130268895856135,
-      "pct_of_portfolio": 0.03459618659654024,
-      "position_cap_usage_pct": 0.23064124397693495,
+      "price": 176.0,
+      "value": 125.8048,
+      "return_pct": -0.2137240886347391,
+      "pct_of_portfolio": 0.03721707199889911,
+      "position_cap_usage_pct": 0.24811381332599405,
       "near_position_cap": false,
       "sector": "Technology",
-      "thesis": "HOLD, past stop-loss: no new DDOG-specific news found dated 12/10-12/11; the 11/23 Gartner SIEM \"Challenger\" placement remains the most recent indexed item and is stale relative to this window. Return deepened to -26.1% (from -22.1% on 12/10), crossing the -25% stop-loss threshold for the first time, but with no fresh negative catalyst found -- reads as sector-beta price action, not company-specific deterioration; flag for continued watch next run. Position ~3.5%.",
+      "thesis": "HOLD: no new DDOG-specific news found dated 12/11-12/14; the 12/1 Gartner Cloud/AI Financial Mgmt Leader placement and 11/30 Bits AI launch remain the latest known items. Return improved to -21.4% (from -26.1% on 12/11), back above the -25% stop-loss threshold. Position ~3.7%.",
       "fundamentals": {
-        "trailingPE": 229.65277,
-        "forwardPE": 51.949482,
+        "trailingPE": 244.44443,
+        "forwardPE": 55.295486,
         "revenueGrowth": 0.352,
         "earningsGrowth": 2.316,
-        "marketCap": 59698388992
+        "marketCap": 63543492608
       },
       "opportunity_tier": false
     },
@@ -176,20 +176,20 @@
       "ticker": "CRDO",
       "shares": 1.2968,
       "cost_basis_per_share": 270.52,
-      "price": 88.38999938964844,
-      "value": 114.62415120849609,
-      "return_pct": -0.6732589110245141,
-      "pct_of_portfolio": 0.03355178301389898,
-      "position_cap_usage_pct": 0.22367855342599322,
+      "price": 83.69999694824219,
+      "value": 108.54215604248047,
+      "return_pct": -0.6905959006792762,
+      "pct_of_portfolio": 0.03211023137709163,
+      "position_cap_usage_pct": 0.2140682091806109,
       "near_position_cap": false,
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new CRDO-specific news found dated 12/10-12/11 (dedicated research pass found only stale/undated items). Standing Q2 FY2027 beat (12/1) and FQ3 non-GAAP gross-margin guide remain the known story. Return improved slightly to -67.3% (from -67.9% on 12/10, within noise). Position ~3.4%.",
+      "thesis": "HOLD, still past stop-loss: no new CRDO-specific news found dated 12/11-12/14 (stale analyst target resets from 12/2 only; an unverified aggregator mention of a 12/11 insider sale could not be confirmed against SEC Form 4 data, so not relied on). Fundamentals remain strong (revenue growth +101.5%, earnings growth +81.8%). Return essentially unchanged at -69.1% (from -69.1% on 12/11). Position ~3.2%.",
       "fundamentals": {
-        "trailingPE": 27.795597,
-        "forwardPE": 9.002229,
+        "trailingPE": 26.320753,
+        "forwardPE": 8.524976,
         "revenueGrowth": 1.015,
         "earningsGrowth": 0.818,
-        "marketCap": 16713838592
+        "marketCap": 15826997248
       },
       "opportunity_tier": false
     },
@@ -197,20 +197,20 @@
       "ticker": "SOFI",
       "shares": 7.0381,
       "cost_basis_per_share": 17.05,
-      "price": 12.739999771118164,
-      "value": 89.66539238910676,
-      "return_pct": -0.25278593717782033,
-      "pct_of_portfolio": 0.026246072556063822,
-      "position_cap_usage_pct": 0.1749738170404255,
+      "price": 12.449999809265137,
+      "value": 87.62434365758897,
+      "return_pct": -0.26979473259442016,
+      "pct_of_portfolio": 0.025922075364062155,
+      "position_cap_usage_pct": 0.17281383576041437,
       "near_position_cap": false,
       "sector": "Financial Services",
-      "thesis": "HOLD, past stop-loss: no new SOFI-specific negative catalyst found dated 12/10-12/11 beyond already-known items (loan-platform expansion, Mastercard tie-up, prior secondary offering). Return improved slightly to -25.3% (from -25.8% on 12/10), still just past the -25% threshold; fundamentals still strong (revenue growth +43.9%, earnings growth +64.4%). Reads as broader macro/beta-driven price action, not fresh deterioration. Position ~2.6%.",
+      "thesis": "HOLD, past stop-loss: no new SOFI-specific negative catalyst found dated 12/11-12/14; the stock's slide to multi-month lows reads as broader credit/dilution/macro-rate-sensitivity concern, not a fresh company-specific event. Fundamentals remain strong (revenue growth +43.9%, earnings growth +64.4%). Return deepened to -27.0% (from -25.3% on 12/11), still just past the -25% threshold on what reads as sector beta. Position ~2.6%.",
       "fundamentals": {
-        "trailingPE": 23.163635,
-        "forwardPE": 14.194354,
+        "trailingPE": 22.636362,
+        "forwardPE": 13.871248,
         "revenueGrowth": 0.439,
         "earningsGrowth": 0.644,
-        "marketCap": 16534486016
+        "marketCap": 16158112768
       },
       "opportunity_tier": false
     },
@@ -218,20 +218,20 @@
       "ticker": "CAT",
       "shares": 0.154,
       "cost_basis_per_share": 779.16,
-      "price": 530.0,
-      "value": 81.62,
-      "return_pct": -0.3197802761948765,
-      "pct_of_portfolio": 0.023891095381925534,
-      "position_cap_usage_pct": 0.1592739692128369,
+      "price": 532.2000122070312,
+      "value": 81.95880187988281,
+      "return_pct": -0.31695670695745254,
+      "pct_of_portfolio": 0.02424602742110878,
+      "position_cap_usage_pct": 0.16164018280739187,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD, past stop-loss: no new CAT-specific news found dated 12/10-12/11; most recent indexed items (off-grid gas power for gold mining, MaK fuel-blending approval) predate this window and don't bear on the standing AI/data-center-power valuation-multiple debate. Return essentially flat at -32.0% (from -32.0% on 12/10). Position ~2.4%.",
+      "thesis": "HOLD, past stop-loss: no new CAT-specific news found dated 12/11-12/14 beyond an immaterial 12/8 Georgia workforce-investment announcement; the standing AI/data-center-power valuation-multiple debate is unchanged. Return essentially flat at -31.7% (from -32.0% on 12/11). Position ~2.4%.",
       "fundamentals": {
-        "trailingPE": 20.800629,
-        "forwardPE": 16.487349,
+        "trailingPE": 20.88697,
+        "forwardPE": 16.576801,
         "revenueGrowth": 0.173,
         "earningsGrowth": 0.461,
-        "marketCap": 242524913664
+        "marketCap": 243531628544
       },
       "opportunity_tier": false
     },
@@ -239,20 +239,20 @@
       "ticker": "AVGO",
       "shares": 0.2253,
       "cost_basis_per_share": 346.25,
-      "price": 350.79998779296875,
-      "value": 79.03523724975587,
-      "return_pct": 0.013140758968862815,
-      "pct_of_portfolio": 0.023134506146373822,
-      "position_cap_usage_pct": 0.1542300409758255,
+      "price": 348.1199951171875,
+      "value": 78.43143489990234,
+      "return_pct": 0.005400707919675091,
+      "pct_of_portfolio": 0.023202519773861043,
+      "position_cap_usage_pct": 0.15468346515907364,
       "near_position_cap": false,
       "sector": "Technology",
-      "thesis": "HOLD, clean beat-and-raise unchanged: no new AVGO-specific news found dated 12/10-12/11 (checked and ruled out a stale 2025 \"CEO pushed back on AI slowdown\" headline resurfacing in search). The 12/9 fiscal Q4 FY2026 beat-and-raise (revenue $35.44B +97% YoY, AI semi revenue $22.3B +245% YoY, FY2027 AI-revenue outlook raised to $125B, new $20B buyback) remains the known story. Return improved further to +1.3% (from -6.8% on 12/10). Position ~2.3%.",
+      "thesis": "HOLD, clean beat-and-raise unchanged: no new AVGO-specific fundamental news dated 12/11-12/14; what's new is sell-side digestion of the already-known 12/9 beat-and-raise (BofA PT to $500, JPMorgan to $600, Citi naming AVGO its top 2027 compute-semis pick, BMO reiterating $575), confirming rather than adding to the thesis. Return essentially flat at +0.5% (from +1.3% on 12/11, within noise). Position ~2.3%.",
       "fundamentals": {
-        "trailingPE": 37.679913,
-        "forwardPE": 11.41652,
+        "trailingPE": 37.392048,
+        "forwardPE": 11.329302,
         "revenueGrowth": 0.967,
         "earningsGrowth": 0.846,
-        "marketCap": 1674589372416
+        "marketCap": 1661796089856
       },
       "opportunity_tier": false
     },
@@ -260,20 +260,20 @@
       "ticker": "AVAV",
       "shares": 0.4403,
       "cost_basis_per_share": 140.8,
-      "price": 135.82000732421875,
-      "value": 59.80154922485352,
-      "return_pct": -0.035369266163219185,
-      "pct_of_portfolio": 0.017504588538567633,
-      "position_cap_usage_pct": 0.11669725692378423,
+      "price": 130.22000122070312,
+      "value": 57.33586653747559,
+      "return_pct": -0.07514203678477901,
+      "pct_of_portfolio": 0.016961777873694,
+      "position_cap_usage_pct": 0.11307851915796001,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD, thesis reinforced: no new 12/10-12/11 item, but research reconfirmed the context behind the standing beat-and-raise thesis -- the 12/8 FQ2 FY2027 beat-and-raise plus a run of recent contract wins (12/2 BlueHalo $99.8M ceiling award + $12.93M AFRL contract, 11/11 $405M LOCUST X3 laser order, 11/9 $940M IDIQ award). Return eased to -3.5% (from -0.7% on 12/10, within noise) -- no stop-loss flag. Position ~1.8%.",
+      "thesis": "HOLD, thesis intact: no new AVAV-specific news found dated 12/11-12/14, but confirmed the standing beat-and-raise context (12/8 FQ2 FY2027: EPS $0.89 vs $0.46 consensus, revenue $549.5M vs $504.7M consensus, record backlog) plus recent contract wins (12/2 BlueHalo $99.8M ceiling award, 12/7 $12.93M AFRL/LOCUST award). Return essentially flat at -7.5% (from -3.5% on 12/11, within noise). Position ~1.7%.",
       "fundamentals": {
         "trailingPE": null,
-        "forwardPE": 30.810555,
+        "forwardPE": 29.540203,
         "revenueGrowth": 0.163,
         "earningsGrowth": null,
-        "marketCap": 6902059008
+        "marketCap": 6617479168
       },
       "opportunity_tier": true
     },
@@ -281,20 +281,20 @@
       "ticker": "UPST",
       "shares": 2.7037,
       "cost_basis_per_share": 25.89,
-      "price": 16.489999771118164,
-      "value": 44.58401238117218,
-      "return_pct": -0.3630745549973672,
-      "pct_of_portfolio": 0.01305024371854366,
-      "position_cap_usage_pct": 0.08700162479029107,
+      "price": 16.110000610351562,
+      "value": 43.55660865020752,
+      "return_pct": -0.37775200423516564,
+      "pct_of_portfolio": 0.012885433943399973,
+      "position_cap_usage_pct": 0.08590289295599982,
       "near_position_cap": false,
       "sector": "Financial Services",
-      "thesis": "HOLD, past stop-loss: no new UPST-specific news found dated 12/10-12/11; most recent dated analyst action remains the stale 10/15 Citizens PT cut to $18. Return essentially flat at -36.3% (from -36.6% on 12/10). Position ~1.3%.",
+      "thesis": "HOLD, past stop-loss: no new UPST-specific news found dated 12/11-12/14; Needham trimmed its PT to $28 (from $30, kept Buy) on 12/3 citing the Upstart Macro Index easing slightly to 1.49 -- modest incremental caution but predates the window and doesn't change the macro-driven read. Return essentially flat at -37.8% (from -36.3% on 12/11). Position ~1.3%.",
       "fundamentals": {
-        "trailingPE": 27.032785,
-        "forwardPE": 5.6088433,
+        "trailingPE": 26.409836,
+        "forwardPE": 5.479592,
         "revenueGrowth": 0.341,
         "earningsGrowth": 0.442,
-        "marketCap": 1631003776
+        "marketCap": 1593418496
       },
       "opportunity_tier": true
     },
@@ -302,20 +302,20 @@
       "ticker": "RKLB",
       "shares": 0.7362,
       "cost_basis_per_share": 69.89,
-      "price": 55.84000015258789,
-      "value": 41.1094081123352,
-      "return_pct": -0.20103018811578352,
-      "pct_of_portfolio": 0.01203318782536515,
-      "position_cap_usage_pct": 0.080221252169101,
+      "price": 56.91999816894531,
+      "value": 41.90450265197754,
+      "return_pct": -0.1855773620125152,
+      "pct_of_portfolio": 0.01239668830026125,
+      "position_cap_usage_pct": 0.08264458866840833,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD, past stop-loss: no new RKLB-specific news found dated 12/10-12/11 beyond the already-logged Iridium-deal milestones and Motiv Space Systems acquisition close, both already priced in. Return deepened to -20.1% (from -18.9% on 12/10). Position ~1.2%.",
+      "thesis": "HOLD: no new RKLB-specific news found dated 12/11-12/14; Neutron/Iridium/Motiv material located is all Q3-era or earlier and already priced in. Return improved to -18.6% (from -20.1% on 12/11), not past stop-loss. Position ~1.2%.",
       "fundamentals": {
         "trailingPE": null,
-        "forwardPE": 780.1062,
+        "forwardPE": 795.19415,
         "revenueGrowth": 0.727,
         "earningsGrowth": null,
-        "marketCap": 37578764288
+        "marketCap": 38305574912
       },
       "opportunity_tier": false
     },
@@ -323,20 +323,20 @@
       "ticker": "MOD",
       "shares": 0.1249,
       "cost_basis_per_share": 172.05,
-      "price": 253.0,
-      "value": 31.5997,
-      "return_pct": 0.47050276082534137,
-      "pct_of_portfolio": 0.009249588908848716,
-      "position_cap_usage_pct": 0.061663926058991445,
+      "price": 252.9499969482422,
+      "value": 31.593454618835448,
+      "return_pct": 0.47021212989388067,
+      "pct_of_portfolio": 0.009346351452751806,
+      "position_cap_usage_pct": 0.06230900968501204,
       "near_position_cap": false,
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no new dated news on the Samsung merger beyond the already-known 12/8 definitive agreement ($267.35/share cash, ~$14.5B); confirmed 2/3 shareholder-vote requirement, boards already unanimously approved, outside closing date 12/8/2027 (implies ~mid-2027 target close), CFIUS/antitrust review still pending. No proxy statement, record date, or vote date found yet -- still an open watch item for next run. Return flat at +47.1% (from +47.1% on 12/10). Position ~0.9%, no cap action needed.",
+      "thesis": "HOLD: no new proxy statement, record date, vote date, or CFIUS/antitrust update found dated 12/11-12/14 on the Samsung merger; multiple sources confirm the proxy (DEFM14A/PREM14A) has not yet been filed and the special-meeting/record dates are still to be announced, with close still expected mid-to-Q3 2027 (inside the known outside date of 12/8/2027). Definitive agreement ($267.35/share cash, ~$14.5B) and board approval remain unchanged. Return flat at +47.0%. Position ~0.9%, no cap action needed.",
       "fundamentals": {
-        "trailingPE": 97.6834,
-        "forwardPE": 24.649645,
+        "trailingPE": 97.66409,
+        "forwardPE": 24.644773,
         "revenueGrowth": 0.346,
         "earningsGrowth": -0.325,
-        "marketCap": 13460141056
+        "marketCap": 13457480704
       },
       "opportunity_tier": false
     },
@@ -344,20 +344,20 @@
       "ticker": "INOD",
       "shares": 1.0195,
       "cost_basis_per_share": 79.32,
-      "price": 29.299999237060547,
-      "value": 29.87134922218323,
-      "return_pct": -0.6306101962044812,
-      "pct_of_portfolio": 0.008743681125385771,
-      "position_cap_usage_pct": 0.05829120750257181,
+      "price": 29.3700008392334,
+      "value": 29.94271585559845,
+      "return_pct": -0.6297276747449143,
+      "pct_of_portfolio": 0.008858010281327782,
+      "position_cap_usage_pct": 0.059053401875518545,
       "near_position_cap": false,
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new INOD-specific news found dated 12/10-12/11; standing items (India/Philippines layoffs, Q3 record $95.6M revenue, raised FY guidance to 42%+ growth) remain unchanged. Return roughly flat at -63.1% (from -63.0% on 12/10, within noise). Position ~0.9% (token size).",
+      "thesis": "HOLD, still past stop-loss: no new INOD-specific news found dated 12/11-12/14 (the Q3-call-mentioned ~$5M/yr federal contract \"verbal win\" has no confirmed signing yet). Standing items (India/Philippines layoffs, Q3 record $95.6M revenue, raised FY guidance to 42%+ growth) remain unchanged. Return roughly flat at -63.0%. Position ~0.9% (token size).",
       "fundamentals": {
-        "trailingPE": 21.231884,
-        "forwardPE": 15.565815,
+        "trailingPE": 21.28261,
+        "forwardPE": 15.6030035,
         "revenueGrowth": 0.529,
         "earningsGrowth": 0.208,
-        "marketCap": 1008291840
+        "marketCap": 1010700800
       },
       "opportunity_tier": true
     },
@@ -365,20 +365,20 @@
       "ticker": "UNH",
       "shares": 0.0718,
       "cost_basis_per_share": 371.29,
-      "price": 341.69000244140625,
-      "value": 24.53334217529297,
-      "return_pct": -0.07972204357400892,
-      "pct_of_portfolio": 0.0071811862037165,
-      "position_cap_usage_pct": 0.047874574691443336,
+      "price": 339.82000732421875,
+      "value": 24.399076525878908,
+      "return_pct": -0.08475852480751238,
+      "pct_of_portfolio": 0.007218024970194177,
+      "position_cap_usage_pct": 0.04812016646796118,
       "near_position_cap": false,
       "sector": "Healthcare",
-      "thesis": "HOLD, catalyst still not company-sized: no new UNH-specific news found dated 12/10-12/11 on the CMS Medicare Advantage overpayment-clawback \"CRUSH\" proposal or the star-ratings lawsuit -- standing watch items remain unresolved but not escalated. NEGATIVE_REVENUE_GROWTH flag remains noise. Return deepened slightly to -8.0% (from -6.8% on 12/10, within noise of this token-sized position). Position ~0.7%.",
+      "thesis": "HOLD, catalyst still not company-sized: no new UNH-specific news found dated 12/11-12/14; the CMS Medicare Advantage overpayment-clawback proposal (dated 11/16) and the star-ratings lawsuit (filed 11/19) both remain unresolved/not escalated. NEGATIVE_REVENUE_GROWTH flag remains noise (-0.4%). Return essentially flat at -8.5% (from -8.0% on 12/11, within noise of this token-sized position). Position ~0.7%.",
       "fundamentals": {
-        "trailingPE": 19.502853,
-        "forwardPE": 14.565512,
+        "trailingPE": 19.396118,
+        "forwardPE": 14.486027,
         "revenueGrowth": -0.004,
         "earningsGrowth": 0.761,
-        "marketCap": 306161975296
+        "marketCap": 304486416384
       },
       "opportunity_tier": false
     },
@@ -386,20 +386,20 @@
       "ticker": "ALAB",
       "shares": 0.1307,
       "cost_basis_per_share": 290.06,
-      "price": 187.07000732421875,
-      "value": 24.450049957275393,
-      "return_pct": -0.3550644441694175,
-      "pct_of_portfolio": 0.007156805631243699,
-      "position_cap_usage_pct": 0.04771203754162466,
+      "price": 184.33999633789062,
+      "value": 24.09323752136231,
+      "return_pct": -0.3644763278704729,
+      "pct_of_portfolio": 0.0071275480388595545,
+      "position_cap_usage_pct": 0.047516986925730365,
       "near_position_cap": false,
       "sector": "Technology",
-      "thesis": "HOLD at the post-trim size: no new ALAB-specific development found dated 12/10-12/11. The 12/1-12/2 Marvell/UALink-to-Ethernet competitive readacross (CEO Matt Murphy's \"no longer a market\" comment) remains the active, unresolved overhang; some analyst color argues Astera's Taurus retimer/fabric line is largely agnostic to UALink vs. Ethernet, a mitigating factor rather than a resolution. Core Q3 fundamentals (record revenue, above-consensus Q4 guide) remain unchanged. Return improved to -35.5% (from -38.1% on 12/10). Position ~0.7%.",
+      "thesis": "HOLD at the post-trim size, past stop-loss: the Marvell/UALink-to-Ethernet overhang remains unresolved with no new fundamental data point dated 12/11-12/14, but sentiment ticked incrementally positive -- Canaccord Genuity initiated coverage at Buy/$300 PT on 12/9 (\"fear is a poor appraiser,\" arguing the selloff overshot fundamentals) and BMO reiterated a $375 PT, both valuation-based counterarguments rather than evidence the competitive overhang is resolved. Core Q3 fundamentals (record revenue, above-consensus Q4 guide) remain unchanged. Return improved to -36.5% (from -35.5% on 12/11, within noise). Position ~0.7%.",
       "fundamentals": {
-        "trailingPE": 73.94071,
-        "forwardPE": 25.847824,
+        "trailingPE": 72.86166,
+        "forwardPE": 25.470613,
         "revenueGrowth": 1.537,
         "earningsGrowth": 0.98,
-        "marketCap": 32696485888
+        "marketCap": 32219328512
       },
       "opportunity_tier": false
     },
@@ -407,20 +407,20 @@
       "ticker": "GE",
       "shares": 0.0597,
       "cost_basis_per_share": 312.39,
-      "price": 346.19000244140625,
-      "value": 20.667543145751953,
-      "return_pct": 0.10819809354142663,
-      "pct_of_portfolio": 0.006049623188008101,
-      "position_cap_usage_pct": 0.04033082125338734,
+      "price": 338.3999938964844,
+      "value": 20.20247963562012,
+      "return_pct": 0.08326128844228173,
+      "pct_of_portfolio": 0.005976537772447211,
+      "position_cap_usage_pct": 0.03984358514964807,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD: no new GE-specific news found dated 12/10-12/11; standing 11/23 leadership transition at GE Aerospace Defense & Systems and 11/25 Malaysia GEnx engine order remain the latest substantive items. Return improved to +10.8% (from +7.2% on 12/10). Position ~0.6%.",
+      "thesis": "HOLD: no new GE-specific news found dated 12/11-12/14; the 11/23 leadership transition at GE Aerospace Defense & Systems and 11/25 Malaysia GEnx engine order remain the latest substantive items. Return improved to +8.3% (from +10.8% on 12/11, within noise). Position ~0.6%.",
       "fundamentals": {
-        "trailingPE": 39.519405,
-        "forwardPE": 37.120358,
+        "trailingPE": 38.674286,
+        "forwardPE": 36.28507,
         "revenueGrowth": 0.159,
         "earningsGrowth": 0.089,
-        "marketCap": 357736120320
+        "marketCap": 349686300672
       },
       "opportunity_tier": false
     },
@@ -428,20 +428,20 @@
       "ticker": "ONDS",
       "shares": 4.1949,
       "cost_basis_per_share": 7.39,
-      "price": 4.0,
-      "value": 16.7796,
-      "return_pct": -0.45872801082543974,
-      "pct_of_portfolio": 0.0049115783395069544,
-      "position_cap_usage_pct": 0.03274385559671303,
+      "price": 3.7200000286102295,
+      "value": 15.60502812001705,
+      "return_pct": -0.49661704619618,
+      "pct_of_portfolio": 0.004616464992492493,
+      "position_cap_usage_pct": 0.03077643328328329,
       "near_position_cap": false,
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new ONDS-specific news found dated 12/10-12/11; most recent substantive items (Q3 2026 earnings beat reported 11/12, Aston Martin Aramco F1 partnership, Regna AI/Palantir launch) predate this window. Return deepened to -45.9% (from -44.4% on 12/10, within noise). Position ~0.5% (token size).",
+      "thesis": "HOLD, still past stop-loss: no new ONDS-specific news found dated 12/11-12/14; most recent items (12/2, 12/4 price/volume notes) are continuations of known post-earnings drift, not fresh catalysts. No company-specific negative development found to justify selling into the stop-loss breach, consistent with this portfolio's standing practice of not acting on price alone absent a fundamental trigger. Return deepened to -49.7% (from -45.9% on 12/11). Position ~0.5% (token size).",
       "fundamentals": {
         "trailingPE": null,
-        "forwardPE": -25.806452,
+        "forwardPE": -24.0,
         "revenueGrowth": 15.586,
         "earningsGrowth": null,
-        "marketCap": 2393044736
+        "marketCap": 2225531648
       },
       "opportunity_tier": true
     },
@@ -449,20 +449,20 @@
       "ticker": "LUNR",
       "shares": 1.69,
       "cost_basis_per_share": 11.24,
-      "price": 9.40999984741211,
-      "value": 15.902899742126465,
-      "return_pct": -0.16281140147579098,
-      "pct_of_portfolio": 0.0046549582772401656,
-      "position_cap_usage_pct": 0.031033055181601106,
+      "price": 9.069999694824219,
+      "value": 15.328299484252929,
+      "return_pct": -0.1930605253715108,
+      "pct_of_portfolio": 0.004534599836620934,
+      "position_cap_usage_pct": 0.030230665577472896,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD: no new LUNR-specific news found dated 12/10-12/11 beyond the already-known 11/23 START space-nuclear design review and 11/3 NASA JPL FALCON-RADAR award, both stale relative to this window. Return deepened to -16.3% (from -12.2% on 12/10). Position ~0.5% (token size).",
+      "thesis": "HOLD: no new LUNR-specific news found dated 12/11-12/14; the 11/23 START space-nuclear design review and 11/9 NASA CLPS-2 lunar-delivery selection remain the latest items, both predating the window. Return deepened to -19.3% (from -16.3% on 12/11). Position ~0.5% (token size).",
       "fundamentals": {
         "trailingPE": null,
-        "forwardPE": -53.263145,
+        "forwardPE": -51.338654,
         "revenueGrowth": 4.137,
         "earningsGrowth": null,
-        "marketCap": 1669283200
+        "marketCap": 1608969088
       },
       "opportunity_tier": true
     },
@@ -470,20 +470,20 @@
       "ticker": "KTOS",
       "shares": 0.4282,
       "cost_basis_per_share": 46.97,
-      "price": 32.40999984741211,
-      "value": 13.877961934661865,
-      "return_pct": -0.3099851001189672,
-      "pct_of_portfolio": 0.004062236122123725,
-      "position_cap_usage_pct": 0.0270815741474915,
+      "price": 32.59000015258789,
+      "value": 13.955038065338135,
+      "return_pct": -0.30615286028128824,
+      "pct_of_portfolio": 0.0041283453129377186,
+      "position_cap_usage_pct": 0.02752230208625146,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new KTOS-specific news found dated 12/10-12/11; most recent identifiable item (a $30M air-defense/C5ISR contract) is over a year stale. The 12/7 Elroy Air Chaparral manufacturing-partner item from the prior review remains the latest substantive catalyst. Return deepened to -31.0% (from -29.9% on 12/10). Position ~0.4%.",
+      "thesis": "HOLD, still past stop-loss: NEW -- a ~$70M single-award production contract for a mission-critical air-defense system was reported 12/11 (The Defense Post), following a $36M contract won in July; a modest positive but not large/transformative enough on its own to offset the drawdown or justify an exception to the stop-loss discipline either way. Return deepened to -30.6% (from -31.0% on 12/11, within noise). Position ~0.4%.",
       "fundamentals": {
-        "trailingPE": 270.08334,
-        "forwardPE": 29.10433,
+        "trailingPE": 271.58334,
+        "forwardPE": 29.265972,
         "revenueGrowth": 0.357,
         "earningsGrowth": null,
-        "marketCap": 6101944320
+        "marketCap": 6135833600
       },
       "opportunity_tier": true
     },
@@ -491,20 +491,20 @@
       "ticker": "SATL",
       "shares": 1.9983,
       "cost_basis_per_share": 6.17,
-      "price": 2.4800000190734863,
-      "value": 4.9557840381145475,
-      "return_pct": -0.5980551022571335,
-      "pct_of_portfolio": 0.0014506139322080218,
-      "position_cap_usage_pct": 0.009670759548053479,
+      "price": 2.244999885559082,
+      "value": 4.486183271312713,
+      "return_pct": -0.6361426441557404,
+      "pct_of_portfolio": 0.0013271560847336666,
+      "position_cap_usage_pct": 0.008847707231557778,
       "near_position_cap": false,
       "sector": "Industrials",
-      "thesis": "HOLD, no new catalyst: no new SATL-specific news found dated 12/10-12/11 beyond the already-known 11/10 Q3 2026 results (revenue $16.04M, EPS -$0.03, missed consensus, adj. EBITDA near-breakeven YTD). Return essentially flat at -59.8% (from -59.5% on 12/10, within noise of this token-sized position). Position ~0.15% (token size).",
+      "thesis": "HOLD, still past stop-loss: no SATL-specific news found squarely within 12/11-12/14, but a $13M agreement to sell/transfer an in-orbit NewSat satellite to an international government customer was announced 12/10 (just before the window) -- a modest positive, not large enough relative to the -63.6% drawdown to justify an exception to the stop-loss discipline. Return essentially flat at -63.6% (from -59.8% on 12/11). Position ~0.1% (token size).",
       "fundamentals": {
         "trailingPE": null,
-        "forwardPE": 20.0,
+        "forwardPE": 18.104837,
         "revenueGrowth": 3.415,
         "earningsGrowth": null,
-        "marketCap": 382150080
+        "marketCap": 345938240
       },
       "opportunity_tier": true
     },
@@ -512,20 +512,20 @@
       "ticker": "THRM",
       "shares": 0.0557,
       "cost_basis_per_share": 28.7,
-      "price": 27.030000686645508,
-      "value": 1.5055710382461547,
-      "return_pct": -0.05818812938517392,
-      "pct_of_portfolio": 0.0004406976388018076,
-      "position_cap_usage_pct": 0.0029379842586787176,
+      "price": 26.989999771118164,
+      "value": 1.5033429872512818,
+      "return_pct": -0.059581889508077884,
+      "pct_of_portfolio": 0.0004447368001504793,
+      "position_cap_usage_pct": 0.0029649120010031955,
       "near_position_cap": false,
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no THRM-specific news found dated 12/10-12/11 (no December 2026 coverage indexed at all); standing Oct 22 Q3 EPS miss remains the known story. Return improved to -5.8% (from -8.2% on 12/10, within noise of this token position). Position ~0.04% (token size).",
+      "thesis": "HOLD: no THRM-specific news found dated 12/11-12/14; the unexplained pre-window slide (-3.1% on 12/8, near 52-week low) has no identified catalyst in any source -- flagged for the next pass in case a delayed explanation surfaces. Return essentially flat at -6.0% (from -5.8% on 12/11, within noise of this token position). Position ~0.04% (token size).",
       "fundamentals": {
-        "trailingPE": 96.53571,
-        "forwardPE": 9.003308,
+        "trailingPE": 96.39285,
+        "forwardPE": 8.9899845,
         "revenueGrowth": 0.047,
         "earningsGrowth": null,
-        "marketCap": 1419197056
+        "marketCap": 1417096704
       },
       "opportunity_tier": true
     }
@@ -533,44 +533,44 @@
   "sector_allocation": [
     {
       "sector": "Communication Services",
-      "pct": 0.1398496517589047,
-      "sector_cap_usage_pct": 0.4661655058630157,
+      "pct": 0.1401524540327204,
+      "sector_cap_usage_pct": 0.4671748467757347,
       "near_sector_cap": false
     },
     {
       "sector": "Consumer Cyclical",
-      "pct": 0.15167526539546106,
-      "sector_cap_usage_pct": 0.5055842179848702,
+      "pct": 0.15379579038485736,
+      "sector_cap_usage_pct": 0.5126526346161913,
       "near_sector_cap": false
     },
     {
       "sector": "Energy",
-      "pct": 0.12284156974047424,
-      "sector_cap_usage_pct": 0.4094718991349141,
+      "pct": 0.1230849897100594,
+      "sector_cap_usage_pct": 0.4102832990335314,
       "near_sector_cap": false
     },
     {
       "sector": "Financial Services",
-      "pct": 0.10299030410048214,
-      "sector_cap_usage_pct": 0.3433010136682738,
+      "pct": 0.10164344652388912,
+      "sector_cap_usage_pct": 0.33881148841296377,
       "near_sector_cap": false
     },
     {
       "sector": "Healthcare",
-      "pct": 0.06267725375281516,
-      "sector_cap_usage_pct": 0.20892417917605055,
+      "pct": 0.06283618429582259,
+      "sector_cap_usage_pct": 0.20945394765274197,
       "near_sector_cap": false
     },
     {
       "sector": "Industrials",
-      "pct": 0.1375670783899357,
-      "sector_cap_usage_pct": 0.45855692796645237,
+      "pct": 0.1375347072893286,
+      "sector_cap_usage_pct": 0.458449024297762,
       "near_sector_cap": false
     },
     {
       "sector": "Technology",
-      "pct": 0.2542195611008639,
-      "sector_cap_usage_pct": 0.8473985370028797,
+      "pct": 0.2524726915264379,
+      "sector_cap_usage_pct": 0.8415756384214598,
       "near_sector_cap": false
     }
   ],
@@ -1210,6 +1210,12 @@
       "total_value": 3416.34,
       "portfolio_return_pct": -0.17046105731407638,
       "benchmark_return_pct": -0.08051626360732676
+    },
+    {
+      "date": "2026-12-14",
+      "total_value": 3380.3,
+      "portfolio_return_pct": -0.1792121135597664,
+      "benchmark_return_pct": -0.09076331399517634
     }
   ],
   "benchmark_ticker": "SPY",
@@ -1219,11 +1225,11 @@
       {
         "ticker": "HLIT",
         "sector": "Technology",
-        "score": 36.03630785,
+        "score": 36.0485142,
         "reasons": [
           "revenue growth 64.5%",
           "earnings growth 543.3%",
-          "forward P/E 11.6"
+          "forward P/E 11.3"
         ],
         "notes": "Harmonic Inc -- broadband/video network infrastructure; Q2'26 broadband revenue +54% YoY on fiber build-out and customer diversification, raised FY26 guidance to $475-495M",
         "opportunity_tier": true
@@ -1231,12 +1237,12 @@
       {
         "ticker": "LEU",
         "sector": "Energy",
-        "score": 34.3031263,
+        "score": 34.29634415,
         "reasons": [
           "earnings growth 642.1%",
-          "forward P/E 16.0"
+          "forward P/E 16.2"
         ],
-        "notes": "Uranium enrichment",
+        "notes": "12/14/26 screen pass: earnings growth (+642%) looks lumpy/contract-timing-driven (SWU delivery recognition), and revenue growth is actually negative (-25.9%) -- not a clean growth trend; real secular tailwind remains (US nuclear-fuel-cycle reshoring, ~$900M 2026 government award), but data is stale (no confirmed Dec 2026 news found) and earnings quality is mixed. Passed on for a buy this run; sector corrected from Industrials to Energy per live fundamentals.",
         "opportunity_tier": true
       },
       {
@@ -1272,12 +1278,12 @@
       {
         "ticker": "TENB",
         "sector": "Technology",
-        "score": 23.5853979,
+        "score": 23.5979505,
         "reasons": [
           "earnings growth 433.1%",
-          "forward P/E 21.4"
+          "forward P/E 21.1"
         ],
-        "notes": "Vulnerability management",
+        "notes": "12/14/26 screen pass: best fundamental quality of the top candidates (profitable, reasonable forward P/E ~21, real revenue growth +9.5%), but insiders have sold 15x with zero purchases over the past 6 months, and shares are down ~25% from their late-Oct high with no clear explanation found; also adds to an already-elevated Technology sector weight (~25% of portfolio). Passed on for a buy this run.",
         "opportunity_tier": true
       },
       {
@@ -1293,11 +1299,11 @@
       {
         "ticker": "NVDA",
         "sector": "Technology",
-        "score": 18.3220666,
+        "score": 18.33315305,
         "reasons": [
           "revenue growth 103.2%",
           "earnings growth 107.7%",
-          "forward P/E 7.7"
+          "forward P/E 7.4"
         ],
         "notes": "AI/datacenter compute leader",
         "opportunity_tier": false
@@ -1305,11 +1311,11 @@
       {
         "ticker": "META",
         "sector": "Communication Services",
-        "score": 17.883494000000002,
+        "score": 17.9231476,
         "reasons": [
           "revenue growth 26.1%",
           "earnings growth 264.8%",
-          "forward P/E 19.3"
+          "forward P/E 18.5"
         ],
         "notes": "Ad business + AI capex efficiency",
         "opportunity_tier": false
@@ -1317,11 +1323,11 @@
       {
         "ticker": "KRMN",
         "sector": "Industrials",
-        "score": 16.446158850000003,
+        "score": 16.3751375,
         "reasons": [
           "revenue growth 65.6%",
           "earnings growth 173.1%",
-          "forward P/E 35.4"
+          "forward P/E 36.8"
         ],
         "notes": "Karman Holdings -- missile/hypersonics and space-launch structures riding the FY2027 defense budget's ~$114B missiles/munitions/hypersonics allocation and industrial-base reshoring (distinct from existing drone/space defense names KTOS/AVAV/RCAT/RKLB/LUNR/VOYG/RDW/HII -- this is sub-tier structures/propulsion supply, not platforms); Q3'26 revenue $202M +66% YoY (~25% organic), Hypersonics & Strategic Missile Defense segment +40% YoY, adj. EBITDA +60% to $61M, record $1.7B backlog, FY26 guidance raised to $755-760M revenue (~61% YoY implied); heavy post-IPO-lockup insider/sponsor (Trive Capital) selling is a real overhang to watch but reads as PE-exit supply, not a governance red flag; Space & Launch segment -7% on a Vulcan launch-schedule shift is a minor, explained soft spot",
         "opportunity_tier": true
@@ -1329,9 +1335,9 @@
     ]
   },
   "opportunity_bucket": {
-    "pct": 0.19694361794029214,
+    "pct": 0.1930973701892634,
     "cap_pct": 0.2,
-    "cap_usage_pct": 0.9847180897014607,
+    "cap_usage_pct": 0.9654868509463169,
     "near_cap": true,
     "over_cap": false
   },
