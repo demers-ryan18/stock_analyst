@@ -1,7 +1,7 @@
 {
   "status": "active",
   "cash": 75.27,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "holdings": [
     {
       "ticker": "CRDO",
@@ -9,8 +9,8 @@
       "cost_basis_per_share": 270.52,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new CRDO-specific news found dated 12/14-12/15 (search coverage for this narrow window was thin). Fundamentals remain strong (revenue growth +101.5%, earnings growth +81.8%). Return essentially flat at -68.8% (from -69.1% on 12/14). Position ~3.3%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new CRDO-specific news found dated 12/15-12/16; fundamentals remain strong (revenue growth +101.5%, earnings growth +81.8%). Return improved to -65.8% (from -68.8% on 12/15). Position ~3.5%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -19,8 +19,8 @@
       "cost_basis_per_share": 127.51,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD: no new DUOL-specific news found dated 12/14-12/15; the EARNINGS_DECLINING flag continues to reflect the known Max-tier-sunset/AI-reinvestment story, already priced in and previously countered by the 12/11 JPMorgan/Jefferies target raises. Return essentially flat at +26.5% (from +26.6% on 12/14). Position ~14.1%, opportunity bucket at 19.34% pre-buy -- both still under their respective 15%/20% caps.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new DUOL-specific news found dated 12/15-12/16; the EARNINGS_DECLINING flag continues to reflect the known Max-tier-sunset/AI-reinvestment story, already priced in. Return improved to +28.9% (from +26.5% on 12/15). Position ~14.1%. Position ~14.1%, opportunity bucket at 19.99% (essentially at, not over, the 20% cap).",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -29,8 +29,8 @@
       "cost_basis_per_share": 79.32,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new INOD-specific news found dated 12/14-12/15. Standing items (federal-contract verbal win unconfirmed, Q3 record $95.6M revenue, raised FY guidance to 42%+ growth) remain unchanged. Return deepened slightly to -63.9% (from -63.0% on 12/14). Position ~0.9% (token size).",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new INOD-specific news found dated 12/15-12/16; standing items (federal-contract verbal win unconfirmed, Q3 record $95.6M revenue, raised FY guidance to 42%+ growth) remain unchanged. Return improved to -62.5% (from -63.9% on 12/15). Position ~0.9%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -39,8 +39,8 @@
       "cost_basis_per_share": 323.17,
       "date_added": "2026-08-30",
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new VRT-specific news found dated 12/14-12/15. Fundamentals remain strong (revenue growth +61.2%, earnings growth +91.2%). Return deepened slightly to -48.0% (from -47.2% on 12/14). Position ~6.8%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new VRT-specific news found dated 12/15-12/16; fundamentals remain strong (revenue growth +61.2%, earnings growth +91.2%). Return improved to -44.0% (from -48.0% on 12/15). Position ~7.2%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -49,8 +49,8 @@
       "cost_basis_per_share": 337.63,
       "date_added": "2026-08-31",
       "sector": "Communication Services",
-      "thesis": "HOLD: no new GOOGL-specific news found dated 12/14-12/15; the standing EARNINGS_DECLINING (Q3 capex/equity-markdown) thesis is unchanged. Return deepened to -22.2% (from -21.0% on 12/14). Position ~13.9%, still under the 15% cap.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new GOOGL-specific news found dated 12/15-12/16; the standing EARNINGS_DECLINING (Q3 capex/equity-markdown) thesis is unchanged. Return improved to -21.2% (from -22.2% on 12/15). Position ~13.9%. Position ~13.9%, still under the 15% cap.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -59,8 +59,8 @@
       "cost_basis_per_share": 260.16,
       "date_added": "2026-08-31",
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no new AMZN-specific news found dated 12/14-12/15; price drift tracks broad market action rather than any company-specific development. Return deepened slightly to -3.6% (from -2.6% on 12/14). Position ~14.4%, still under the 15% cap.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new AMZN-specific news found dated 12/15-12/16; price drift tracks broad market action rather than any company-specific development. Return essentially flat to -3.8% (from -3.6% on 12/15). Position ~14.1%. Position ~14.1%, still under the 15% cap.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -69,8 +69,8 @@
       "cost_basis_per_share": 159.93,
       "date_added": "2026-08-31",
       "sector": "Energy",
-      "thesis": "HOLD: no new XOM-specific news found dated 12/14-12/15; the pullback continues to read as oil-price/sector beta (crude weakness following the 12/11 Iran-de-escalation move) rather than company-specific deterioration. Return deepened to -8.3% (from -5.4% on 12/14). Position ~12.0%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new XOM-specific news found dated 12/15-12/16; the latest confirmed item (12/1 FY2027 guidance reaffirmation) predates the window. Return essentially flat to -8.1% (from -8.3% on 12/15). Position ~11.9%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -79,8 +79,8 @@
       "cost_basis_per_share": 69.94,
       "date_added": "2026-09-01",
       "sector": "Financial Services",
-      "thesis": "HOLD: no new AFRM-specific news found dated 12/14-12/15; the 12/10-12/11 catalysts (FDIC deposit-insurance approval, RBC/Wells Fargo upgrades) remain the latest items. Return essentially flat at -8.1% (from -7.7% on 12/14). Position ~6.3%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new AFRM-specific news found dated 12/15-12/16; the 12/10-12/11 catalysts (FDIC deposit-insurance approval, RBC/Wells Fargo upgrades) remain the latest items. Return improved to -5.4% (from -8.1% on 12/15). Position ~6.4%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -89,8 +89,8 @@
       "cost_basis_per_share": 223.84,
       "date_added": "2026-09-01",
       "sector": "Technology",
-      "thesis": "HOLD: no new DDOG-specific news found dated 12/14-12/15; the 12/1 Gartner Cloud/AI Financial Mgmt Leader placement and 11/30 Bits AI launch remain the latest known items. Return improved to -16.4% (from -21.4% on 12/14), further above the -25% stop-loss threshold. Position ~4.0%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new DDOG-specific news found dated 12/15-12/16; the 12/1 Gartner Cloud/AI Financial Mgmt Leader placement remains the latest item. Return essentially flat to -16.8% (from -16.4% on 12/15). Position ~3.9%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -99,8 +99,8 @@
       "cost_basis_per_share": 1160.0,
       "date_added": "2026-09-01",
       "sector": "Healthcare",
-      "thesis": "HOLD: no new LLY-specific news found dated 12/14-12/15; the 12/11 Foundayo type-2-diabetes FDA approval remains the latest catalyst. Return eased slightly to +16.2% (from +17.5% on 12/14, within noise). Position ~5.6%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new LLY-specific news found dated 12/15-12/16; the 12/11 Foundayo type-2-diabetes FDA approval remains the latest catalyst. Return eased to +14.8% (from +16.2% on 12/15). Position ~5.4%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -109,8 +109,8 @@
       "cost_basis_per_share": 17.05,
       "date_added": "2026-09-01",
       "sector": "Financial Services",
-      "thesis": "HOLD, past stop-loss: no new SOFI-specific negative catalyst found dated 12/14-12/15; the slide continues to read as broader credit/dilution/macro-rate-sensitivity beta, not a fresh company-specific event. Fundamentals remain strong (revenue growth +43.9%, earnings growth +64.4%). Return deepened to -29.4% (from -27.0% on 12/14). Position ~2.5%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new SOFI-specific negative catalyst found dated 12/15-12/16; the slide continues to read as broader credit/dilution/macro-rate-sensitivity beta, not a fresh company-specific event. Fundamentals remain strong (revenue growth +43.9%, earnings growth +64.4%). Return essentially flat to -29.7% (from -29.4% on 12/15). Position ~2.5%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -119,8 +119,8 @@
       "cost_basis_per_share": 779.16,
       "date_added": "2026-09-01",
       "sector": "Industrials",
-      "thesis": "HOLD, past stop-loss: no new CAT-specific news found dated 12/14-12/15; the standing AI/data-center-power valuation-multiple debate is unchanged. Return essentially flat at -32.2% (from -31.7% on 12/14). Position ~2.4%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new CAT-specific news found dated 12/15-12/16; the standing AI/data-center-power valuation-multiple debate is unchanged. Return improved to -30.1% (from -32.2% on 12/15). Position ~2.5%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -129,8 +129,8 @@
       "cost_basis_per_share": 25.89,
       "date_added": "2026-09-09",
       "sector": "Financial Services",
-      "thesis": "HOLD, past stop-loss: no new UPST-specific news found dated 12/14-12/15; the 12/3 Needham PT trim ($30->$28, kept Buy) remains the latest item and predates the window. Return deepened to -39.8% (from -37.8% on 12/14). Position ~1.3%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new UPST-specific news found dated 12/15-12/16; the 12/3 Needham PT trim ($30->$28, kept Buy) remains the latest item and predates the window. Return improved to -36.4% (from -39.8% on 12/15). Position ~1.3%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -139,8 +139,8 @@
       "cost_basis_per_share": 140.8,
       "date_added": "2026-09-09",
       "sector": "Industrials",
-      "thesis": "HOLD, thesis intact: no new AVAV-specific news found dated 12/14-12/15; the 12/8 FQ2 FY2027 beat-and-raise and recent BlueHalo/AFRL contract wins remain the latest items. Return deepened slightly to -9.4% (from -7.5% on 12/14, within noise). Position ~1.7%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new AVAV-specific news found dated 12/15-12/16; the 12/8 FQ2 FY2027 beat-and-raise and BlueHalo/AFRL contract wins remain the latest items. Return deepened to -12.3% (from -9.4% on 12/15). Position ~1.6%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -149,8 +149,8 @@
       "cost_basis_per_share": 172.05,
       "date_added": "2026-09-17",
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no new proxy statement, record date, vote date, or CFIUS/antitrust update found dated 12/14-12/15 on the Samsung merger; the proxy (DEFM14A/PREM14A) still has not been filed per the latest confirmed sourcing (12/10). Definitive agreement ($267.35/share cash, ~$14.5B) and board approval remain unchanged; the EARNINGS_DECLINING flag is known merger-accounting noise, not a thesis break. Return essentially flat at +47.2% (from +47.0% on 12/14). Position ~0.9%, no cap action needed.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new proxy statement, vote date, or CFIUS/antitrust update found dated 12/15-12/16; one routine DEFA14A supplemental merger-communications filing located (not the definitive proxy), plus boilerplate plaintiff-law-firm 'investigating the sale process' chatter common to nearly all M&A deals -- not a real red flag. Definitive agreement ($267.35/share cash, ~$14.5B) and board approval remain unchanged; the EARNINGS_DECLINING flag is known merger-accounting noise, not a thesis break. Return essentially flat to +47.1% (from +47.2% on 12/15). Position ~0.9%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -159,8 +159,8 @@
       "cost_basis_per_share": 7.39,
       "date_added": "2026-09-18",
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new ONDS-specific news found dated 12/14-12/15; no company-specific negative development found to justify selling into the stop-loss breach, consistent with this portfolio's standing practice of not acting on price alone absent a fundamental trigger. Return deepened to -50.9% (from -49.7% on 12/14). Position ~0.5% (token size).",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new ONDS-specific news found dated 12/15-12/16; no company-specific negative development found to justify selling into the stop-loss breach, consistent with this portfolio's standing practice of not acting on price alone absent a fundamental trigger. Return improved to -49.5% (from -50.9% on 12/15). Position ~0.5%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -169,8 +169,8 @@
       "cost_basis_per_share": 69.89,
       "date_added": "2026-09-21",
       "sector": "Industrials",
-      "thesis": "HOLD: no new RKLB-specific news found dated 12/14-12/15; Neutron/Iridium/Motiv material located is all older and already priced in. Return essentially flat at -18.4% (from -18.6% on 12/14), not past stop-loss. Position ~1.3%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new RKLB-specific news found dated 12/15-12/16; Iridium/Motiv material located is older and already priced in. Return deepened to -23.0% (from -18.4% on 12/15). Position ~1.2%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -179,8 +179,8 @@
       "cost_basis_per_share": 46.97,
       "date_added": "2026-09-22",
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new KTOS-specific news found dated 12/14-12/15; the 12/11 ~$70M air-defense production contract remains the latest item and predates the window. Return essentially flat at -30.8% (from -30.6% on 12/14, within noise). Position ~0.4%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new KTOS-specific news found dated 12/15-12/16; the 12/11 ~$70M air-defense production contract remains the latest item and predates the window. Return deepened to -32.9% (from -30.8% on 12/15). Position ~0.4%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -189,8 +189,8 @@
       "cost_basis_per_share": 371.29,
       "date_added": "2026-09-23",
       "sector": "Healthcare",
-      "thesis": "HOLD, catalyst still not company-sized: no new UNH-specific news found dated 12/14-12/15; the CMS Medicare Advantage overpayment-clawback proposal and star-ratings lawsuit remain unresolved/not escalated. NEGATIVE_REVENUE_GROWTH flag remains noise (-0.4%). Return essentially flat at -9.0% (from -8.5% on 12/14, within noise of this token-sized position). Position ~0.7%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new UNH-specific news found dated 12/15-12/16; the CMS Medicare Advantage overpayment-clawback proposal and star-ratings lawsuit remain unresolved/not escalated. NEGATIVE_REVENUE_GROWTH flag remains noise (-0.4%). Return essentially flat to -8.7% (from -9.0% on 12/15). Position ~0.7%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -199,8 +199,8 @@
       "cost_basis_per_share": 6.17,
       "date_added": "2026-09-25",
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new SATL-specific news found dated 12/14-12/15 (search turned up nothing newer than the 12/10 in-orbit NewSat sale). Return deepened to -65.6% (from -63.6% on 12/14), but the position is token-sized (~0.1%) and doesn't warrant forcing a sale into illiquidity without a fresh negative catalyst.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new SATL-specific news found dated 12/15-12/16; the position is token-sized and doesn't warrant forcing a sale into illiquidity without a fresh negative catalyst. Return essentially flat to -65.5% (from -65.6% on 12/15). Position ~0.1%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -209,8 +209,8 @@
       "cost_basis_per_share": 312.39,
       "date_added": "2026-10-01",
       "sector": "Industrials",
-      "thesis": "HOLD: no new GE-specific news found dated 12/14-12/15; the 12/11 dividend declaration is routine, not thesis-relevant. Return eased to +5.4% (from +8.3% on 12/14, within noise). Position ~0.6%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new GE-specific news found dated 12/15-12/16; the 12/11 dividend declaration remains routine, not thesis-relevant. Return eased to +2.5% (from +5.4% on 12/15). Position ~0.6%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -219,8 +219,8 @@
       "cost_basis_per_share": 346.25,
       "date_added": "2026-10-14",
       "sector": "Technology",
-      "thesis": "HOLD, clean beat-and-raise unchanged: no new AVGO-specific fundamental news dated 12/14-12/15; sell-side digestion of the 12/9 beat-and-raise remains the latest activity. Return essentially flat at +1.1% (from +0.5% on 12/14, within noise). Position ~2.3%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no confirmed-dated AVGO-specific news found 12/15-12/16 (unverified pre-market-drop/AI-slowdown-pushback snippets couldn't be confirmed and are treated as noise); the 12/9 beat-and-raise thesis remains unchanged. Return improved to +4.2% (from +1.1% on 12/15). Position ~2.4%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -229,8 +229,8 @@
       "cost_basis_per_share": 290.06,
       "date_added": "2026-10-21",
       "sector": "Technology",
-      "thesis": "HOLD at the post-trim size, past stop-loss: the Marvell/UALink-to-Ethernet overhang remains unresolved with no new fundamental data point dated 12/14-12/15; the 12/9 Canaccord Buy initiation and BMO $375 PT reiteration remain the latest counterarguments. Core Q3 fundamentals (record revenue, above-consensus Q4 guide) remain unchanged. Return improved to -35.3% (from -36.5% on 12/14). Position ~0.7%.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, still past stop-loss: no new ALAB-specific news found dated 12/15-12/16; the Marvell/UALink-to-Ethernet overhang remains unresolved, with the 12/9 Canaccord Buy initiation and BMO $375 PT reiteration as the latest counterarguments. Core Q3 fundamentals (record revenue, above-consensus Q4 guide) remain unchanged. Return improved to -28.5% (from -35.3% on 12/15). Position ~0.8%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -239,8 +239,8 @@
       "cost_basis_per_share": 28.7,
       "date_added": "2026-10-01",
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no new THRM-specific news found dated 12/14-12/15; the unexplained pre-window slide has no identified catalyst in any source, flagged for the next pass in case a delayed explanation surfaces. Return deepened slightly to -8.5% (from -6.0% on 12/14, within noise of this token position). Position ~0.04% (token size).",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new THRM-specific news found dated 12/15-12/16; the unexplained pre-window slide still has no identified catalyst in any source. Return improved to -6.3% (from -8.5% on 12/15). Position ~0.0%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -249,8 +249,8 @@
       "cost_basis_per_share": 11.24,
       "date_added": "2026-12-03",
       "sector": "Industrials",
-      "thesis": "HOLD: no new LUNR-specific news found dated 12/14-12/15; the 11/23 START space-nuclear design review and 11/9 NASA CLPS-2 lunar-delivery selection remain the latest items. Return deepened to -22.5% (from -19.3% on 12/14). Position ~0.4% (token size).",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD: no new LUNR-specific news found dated 12/15-12/16; the 11/23 START space-nuclear design review and 11/9 NASA CLPS-2 lunar-delivery selection remain the latest items. Return essentially flat to -23.3% (from -22.5% on 12/15). Position ~0.4%.",
+      "last_review": "2026-12-16",
       "status": "active"
     },
     {
@@ -259,8 +259,8 @@
       "cost_basis_per_share": 10.04,
       "date_added": "2026-12-15",
       "sector": "Technology",
-      "thesis": "BUY: Harmonic Inc sourced from the standard watchlist screen (highest-scoring opportunity-tier candidate; quant score driven by 64.5% revenue growth, 543.3% earnings growth, forward P/E 11.1; market cap ~$1.08B). Passed on the two higher-scoring candidates on this screen for documented, specific reasons: SERV (Serve Robotics) remains disqualified -- its anchor Uber Eats relationship was confirmed non-renewed in early 2027, Uber sold its entire equity stake, and FY26 revenue guidance was cut from ~$26M to $9-10M (consistent with this portfolio's repeated 9/21-10/21 disqualifications of the same name); and LEU was passed again per yesterday's (12/14) screen note (lumpy earnings, negative revenue growth). Also passed on TENB, which yesterday's (12/14) screen flagged for heavy one-sided insider selling (15x sales, zero purchases over 6 months) with no clear reason for its ~25% post-October drawdown. HLIT itself was verified skeptically before buying: insider activity is clean (CEO has made zero open-market sales in the trailing 12 months, one director is a net buyer; the only sales found were two routine, modest transactions from May 2026, nothing like TENB's pattern); the MediaKind Video-segment divestiture closed 6/17/26 for $145M cash, already resolved and value-accretive, leaving Harmonic a pure-play broadband company; customer concentration is improving rather than collapsing (Comcast+Spectrum down to 54% combined, Rest-of-Market revenue +101% YoY to 46% of total), with FY26 guidance raised a third time this year to $545-555M and backlog +58% YoY. One analyst downgrade (unnamed, no clear reason found) in the past month is the only soft caveat; consensus remains Overweight. Opportunity-tier; sized to the opportunity-bucket's remaining room (~$22.24) rather than the full per-position cap, keeping combined opportunity-tier exposure under the 20% opportunity_bucket_max_pct cap.",
-      "last_review": "2026-12-15",
+      "thesis": "HOLD, first full-day review since the 12/15 buy: no confirmed-dated HLIT-specific news found 12/15-12/16; the MediaKind divestiture, improving customer concentration, raised FY26 guidance, and clean insider-activity thesis stand unchanged. Return +4.6% from the $10.04 entry. Position ~0.6%, opportunity bucket at 19.99% of the 20% cap (essentially full).",
+      "last_review": "2026-12-16",
       "status": "active"
     }
   ]
