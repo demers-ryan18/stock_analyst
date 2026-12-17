@@ -1,6 +1,6 @@
 {
   "status": "active",
-  "cash": 75.27,
+  "cash": 90.37,
   "last_updated": "2026-12-16",
   "holdings": [
     {
@@ -15,11 +15,11 @@
     },
     {
       "ticker": "DUOL",
-      "shares": 2.9183,
+      "shares": 2.8306,
       "cost_basis_per_share": 127.51,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD: no new DUOL-specific news found dated 12/16-12/17; the EARNINGS_DECLINING flag continues to reflect the known Max-tier-sunset/AI-reinvestment story, already priced in. Return extended to +35.0% (from +28.9% on 12/16). Position ~14.1%, opportunity bucket fully saturated (room $0.00) -- no further opportunity-tier buys possible without trimming elsewhere.",
+      "thesis": "TRIM (opportunity-bucket cap): combined opportunity-tier exposure drifted to 20.12% of the portfolio, over the 20% opportunity_bucket_max_pct cap, purely on today's broad market rally lifting every opportunity-tier holding (DUOL/AVAV/UPST/INOD/HLIT/ONDS/LUNR/KTOS/SATL/THRM all up). Trimmed DUOL, the bucket's largest position (and the largest holding overall), by 0.0877 shares to bring combined opportunity exposure back to ~19.7%, consistent with the 12/11 precedent for the same cap. Pure sizing rebalance -- fundamentals/thesis unchanged: no new DUOL-specific news found dated 12/16-12/17; the EARNINGS_DECLINING flag remains the known Max-tier-sunset/AI-reinvestment story. Return +35.0%. Position ~13.7% post-trim, still under the 15% max_position_pct cap.",
       "last_review": "2026-12-17",
       "status": "active"
     },

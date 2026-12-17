@@ -1,11 +1,13 @@
 # Portfolio Report — 2026-12-17
 
 **Total portfolio value:** $3,561.69  
-**Cash:** $75.27 (2.1%)
+**Cash:** $90.37 (2.5%)
 
 ## Today's decisions
 
-No BUY/SELL/TRIM/ADD decisions today — all positions held.
+| Action | Ticker | Shares | Price | Rationale |
+|---|---|---|---|---|
+| TRIM | DUOL | -0.0877 | $172.18 | Combined opportunity-tier exposure drifted to 20.12% of the portfolio, over the 20% opportunity_bucket_max_pct cap (settings.yaml) -- purely on today's broad market rally lifting every opportunity-tier holding at once (DUOL +35.0%, AVAV -4.9%->improved, UPST, INOD, HLIT, ONDS, LUNR, KTOS, SATL, THRM all up from 12/16). No new sub-0B market-cap entrant triggered this; it is a pure price-drift sizing breach, same mechanism as the 12/11 cap breach. Trimmed DUOL, the bucket's largest position (14.1% of portfolio, and the largest holding overall), by 0.0877 shares (~$15.10) to bring combined opportunity exposure back to ~19.7%, consistent with the 12/11 precedent. Pure sizing rebalance -- fundamentals/thesis unchanged: no new DUOL-specific news found dated 12/16-12/17 (confirmed via today's research pass); the EARNINGS_DECLINING flag remains the known deliberate Max-tier-sunset/AI-reinvestment story, not operational deterioration. Position ~13.7% post-trim, still under the 15% max_position_pct cap. |
 
 ## Current holdings
 
@@ -19,7 +21,7 @@ No BUY/SELL/TRIM/ADD decisions today — all positions held.
 | CAT | 0.154 | $779.16 | $569.64 | $87.72 | -26.9% | 2.5% |
 | CRDO | 1.2968 | $270.52 | $107.14 | $138.94 | -60.4% | 3.9% |
 | DDOG | 0.7148 | $223.84 | $201.23 | $143.84 | -10.1% | 4.0% |
-| DUOL | 2.9183 | $127.51 | $172.18 | $502.47 | 35.0% | 14.1% |
+| DUOL | 2.8306 | $127.51 | $172.18 | $487.37 | 35.0% | 13.7% |
 | GE | 0.0597 | $312.39 | $331.85 | $19.81 | 6.2% | 0.6% |
 | GOOGL | 1.7771 | $337.63 | $279.92 | $497.45 | -17.1% | 14.0% |
 | HLIT | 2.0916 | $10.04 | $10.96 | $22.92 | 9.2% | 0.6% |
@@ -48,4 +50,4 @@ No BUY/SELL/TRIM/ADD decisions today — all positions held.
 | Financial Services | 10.1% |
 | Healthcare | 5.8% |
 | Industrials | 14.0% |
-| Technology | 27.4% |
+| Technology | 27.0% |
