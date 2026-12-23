@@ -1,54 +1,162 @@
-# Portfolio Report — 2026-12-21
+# Portfolio Report — 2026-12-23
 
-**Total portfolio value:** $3,655.96  
-**Cash:** $74.54 (2.0%)
+**Total portfolio value:** $3,619.19  
+**Cash:** $74.54 (2.1%)
 
 ## Today's decisions
 
-| Action | Ticker | Shares | Price | Rationale |
-|---|---|---|---|---|
-| BUY | FIX | 0.0246 | $1217.41 | BUY: Comfort Systems USA sourced from the standard watchlist screen (highest-ranked non-disqualified, non-opportunity-tier candidate; quant score driven by 53.7% revenue growth, 68.6% earnings growth, forward P/E 18.1; market cap ~$42.6B). Passed on the two higher-scoring candidates, IONQ and ASTS, both previously sold from this portfolio on broken theses that remain unresolved as of this research: IONQ's dilution concern is confirmed ongoing (the Elisity acquisition closed 11/4 issuing ~32M new shares, plus a separate $2B/20.5M-share-plus-warrants equity offering, with Morgan Stanley and Rosenblatt both cutting price targets explicitly citing the dilution); ASTS's SpaceX competitive threat has arguably worsened (finished satellites sitting idle at Cape Canaveral awaiting a third-party launch slot, one analyst calling AST's own-rocket timeline 'totally unrealistic', SpaceX Starlink Direct-to-Cell already running 600+ satellites vs. AST's 12, and Q3 revenue missed consensus). Also excluded ASML and TSM despite high scores -- both are foreign companies (Netherlands, Taiwan) trading as US ADRs, which this portfolio's US-equities-only / no-international-listings constraint rules out. Passed on mega-cap candidates NVDA (fresh China chip-export-policy overhang after Huang's Dec 1 House testimony, plus reports of AI-server rental rates softening) and META (a fresh Dec 16 multistate-AG lawsuit against AI developers, plus a Dec 14 UK CMA WhatsApp-interoperability order) -- both carry new, undigested legal/regulatory risk this week. Also passed on CBRS (Cerebras): real Dec catalysts (Nvidia strategic collaboration, new Brazil data-center deal) but already richly valued post-IPO (~$66-100B) with its next earnings print flagged by one analyst as 'the test' -- more speculative than warranted for a token-sized buy. FIX itself: no new December news found, but no new red flags either beyond the already-documented Texas/data-center geographic concentration; Q3'26 revenue ~$3.77B (+54% YoY, beat), backlog a record ~$17.8B (+90% YoY), operating cash flow topped $1B in a single quarter for the first time -- a distinct services/EPC angle on the AI-data-center buildout theme from already-held equipment names VRT/MOD. Sized to available deployable cash (~$31 above the 2% buffer floor on $3,655.96 total value) rather than the full per-position cap; Industrials sector has ample room (~14.3% of the 30% cap pre-buy). |
+No BUY/SELL/TRIM/ADD decisions today — all positions held.
 
 ## Current holdings
 
 | Ticker | Shares | Cost Basis | Price | Value | Return | % of Portfolio |
 |---|---|---|---|---|---|---|
-| AFRM | 3.2885 | $69.94 | $67.78 | $222.89 | -3.1% | 6.1% |
-| ALAB | 0.1307 | $290.06 | $224.49 | $29.34 | -22.6% | 0.8% |
-| AMZN | 1.9219 | $260.16 | $269.62 | $518.18 | 3.6% | 14.2% |
-| AVAV | 0.4403 | $140.80 | $143.27 | $63.08 | 1.8% | 1.7% |
-| AVGO | 0.2253 | $346.25 | $399.79 | $90.07 | 15.5% | 2.5% |
-| CAT | 0.154 | $779.16 | $581.44 | $89.54 | -25.4% | 2.4% |
-| CRDO | 1.2968 | $270.52 | $100.83 | $130.76 | -62.7% | 3.6% |
-| DDOG | 0.7148 | $223.84 | $204.14 | $145.92 | -8.8% | 4.0% |
-| DUOL | 2.7507 | $127.51 | $177.41 | $488.00 | 39.1% | 13.3% |
-| FIX | 0.0246 | $1217.41 | $1217.41 | $29.95 | 0.0% | 0.8% |
-| GE | 0.0597 | $312.39 | $349.22 | $20.85 | 11.8% | 0.6% |
-| GOOGL | 1.7771 | $337.63 | $290.16 | $515.64 | -14.1% | 14.1% |
-| HLIT | 2.0916 | $10.04 | $11.31 | $23.66 | 12.6% | 0.6% |
-| INOD | 1.0195 | $79.32 | $33.35 | $34.00 | -58.0% | 0.9% |
-| KTOS | 0.4282 | $46.97 | $34.78 | $14.89 | -26.0% | 0.4% |
-| LLY | 0.1379 | $1160.00 | $1314.47 | $181.27 | 13.3% | 5.0% |
-| LUNR | 1.69 | $11.24 | $11.20 | $18.93 | -0.4% | 0.5% |
-| MOD | 0.1249 | $172.05 | $252.40 | $31.52 | 46.7% | 0.9% |
-| ONDS | 4.1949 | $7.39 | $5.15 | $21.60 | -30.3% | 0.6% |
-| RKLB | 0.7362 | $69.89 | $61.12 | $45.00 | -12.5% | 1.2% |
-| SATL | 1.9983 | $6.17 | $3.08 | $6.15 | -50.1% | 0.2% |
-| SOFI | 7.0381 | $17.05 | $13.06 | $91.92 | -23.4% | 2.5% |
-| THRM | 0.0557 | $28.70 | $28.16 | $1.57 | -1.9% | 0.0% |
-| UNH | 0.0718 | $371.29 | $348.73 | $25.04 | -6.1% | 0.7% |
-| UPST | 2.7037 | $25.89 | $18.49 | $49.99 | -28.6% | 1.4% |
-| VRT | 1.3468 | $323.17 | $195.08 | $262.73 | -39.6% | 7.2% |
-| XOM | 2.7512 | $159.93 | $155.90 | $428.91 | -2.5% | 11.7% |
+| AFRM | 3.2885 | $69.94 | $68.99 | $226.87 | -1.4% | 6.3% |
+| ALAB | 0.1307 | $290.06 | $211.97 | $27.70 | -26.9% | 0.8% |
+| AMZN | 1.9219 | $260.16 | $273.24 | $525.14 | 5.0% | 14.5% |
+| AVAV | 0.4403 | $140.80 | $137.47 | $60.53 | -2.4% | 1.7% |
+| AVGO | 0.2253 | $346.25 | $399.65 | $90.04 | 15.4% | 2.5% |
+| CAT | 0.154 | $779.16 | $586.40 | $90.31 | -24.7% | 2.5% |
+| CRDO | 1.2968 | $270.52 | $96.99 | $125.78 | -64.1% | 3.5% |
+| DDOG | 0.7148 | $223.84 | $195.20 | $139.53 | -12.8% | 3.9% |
+| DUOL | 2.7507 | $127.51 | $168.79 | $464.29 | 32.4% | 12.8% |
+| FIX | 0.0246 | $1217.41 | $1207.88 | $29.71 | -0.8% | 0.8% |
+| GE | 0.0597 | $312.39 | $356.07 | $21.26 | 14.0% | 0.6% |
+| GOOGL | 1.7771 | $337.63 | $289.42 | $514.33 | -14.3% | 14.2% |
+| HLIT | 2.0916 | $10.04 | $11.27 | $23.57 | 12.3% | 0.7% |
+| INOD | 1.0195 | $79.32 | $31.67 | $32.29 | -60.1% | 0.9% |
+| KTOS | 0.4282 | $46.97 | $33.90 | $14.52 | -27.8% | 0.4% |
+| LLY | 0.1379 | $1160.00 | $1329.23 | $183.30 | 14.6% | 5.1% |
+| LUNR | 1.69 | $11.24 | $10.11 | $17.09 | -10.1% | 0.5% |
+| MOD | 0.1249 | $172.05 | $253.65 | $31.68 | 47.4% | 0.9% |
+| ONDS | 4.1949 | $7.39 | $4.70 | $19.72 | -36.4% | 0.5% |
+| RKLB | 0.7362 | $69.89 | $57.40 | $42.25 | -17.9% | 1.2% |
+| SATL | 1.9983 | $6.17 | $2.78 | $5.56 | -54.9% | 0.2% |
+| SOFI | 7.0381 | $17.05 | $13.31 | $93.64 | -22.0% | 2.6% |
+| THRM | 0.0557 | $28.70 | $28.56 | $1.59 | -0.5% | 0.0% |
+| UNH | 0.0718 | $371.29 | $346.31 | $24.87 | -6.7% | 0.7% |
+| UPST | 2.7037 | $25.89 | $18.25 | $49.34 | -29.5% | 1.4% |
+| VRT | 1.3468 | $323.17 | $186.97 | $251.81 | -42.1% | 7.0% |
+| XOM | 2.7512 | $159.93 | $159.18 | $437.94 | -0.5% | 12.1% |
 
 ## Sector allocation
 
 | Sector | % of Portfolio |
 |---|---|
-| Communication Services | 14.1% |
-| Consumer Cyclical | 15.1% |
-| Energy | 11.7% |
-| Financial Services | 10.0% |
-| Healthcare | 5.6% |
-| Industrials | 15.1% |
-| Technology | 26.4% |
+| Communication Services | 14.2% |
+| Consumer Cyclical | 15.4% |
+| Energy | 12.1% |
+| Financial Services | 10.2% |
+| Healthcare | 5.8% |
+| Industrials | 14.7% |
+| Technology | 25.5% |
+
+## Data fetch errors
+
+- AAOI: fundamentals fetch failed (no price data returned)
+- AAPL: fundamentals fetch failed (no price data returned)
+- ADBE: fundamentals fetch failed (no price data returned)
+- AEVA: fundamentals fetch failed (no price data returned)
+- AFRM: fundamentals fetch failed (no price data returned)
+- ALAB: fundamentals fetch failed (no price data returned)
+- AMBA: fundamentals fetch failed (no price data returned)
+- AMD: fundamentals fetch failed (no price data returned)
+- AMKR: fundamentals fetch failed (no price data returned)
+- AMSC: fundamentals fetch failed (no price data returned)
+- AMZN: fundamentals fetch failed (no price data returned)
+- ASML: fundamentals fetch failed (no price data returned)
+- ASTS: fundamentals fetch failed (no price data returned)
+- AVAV: fundamentals fetch failed (no price data returned)
+- AVGO: fundamentals fetch failed (no price data returned)
+- BBAI: fundamentals fetch failed (no price data returned)
+- CAT: fundamentals fetch failed (no price data returned)
+- CBRS: fundamentals fetch failed (no price data returned)
+- CCXI: fundamentals fetch failed (no price data returned)
+- CMG: fundamentals fetch failed (no price data returned)
+- COHU: fundamentals fetch failed (no price data returned)
+- COST: fundamentals fetch failed (no price data returned)
+- CRDO: fundamentals fetch failed (no price data returned)
+- CRM: fundamentals fetch failed (no price data returned)
+- CRWD: fundamentals fetch failed (no price data returned)
+- DDOG: fundamentals fetch failed (no price data returned)
+- DE: fundamentals fetch failed (no price data returned)
+- DUOL: fundamentals fetch failed (no price data returned)
+- EVLV: fundamentals fetch failed (no price data returned)
+- FCEL: fundamentals fetch failed (no price data returned)
+- FIX: fundamentals fetch failed (no price data returned)
+- GE: fundamentals fetch failed (no price data returned)
+- GOOGL: fundamentals fetch failed (no price data returned)
+- GPCR: fundamentals fetch failed (no price data returned)
+- HCI: fundamentals fetch failed (no price data returned)
+- HII: fundamentals fetch failed (no price data returned)
+- HIMS: fundamentals fetch failed (no price data returned)
+- HLIT: fundamentals fetch failed (no price data returned)
+- ICE: fundamentals fetch failed (no price data returned)
+- IDN: fundamentals fetch failed (no price data returned)
+- INOD: fundamentals fetch failed (no price data returned)
+- INTU: fundamentals fetch failed (no price data returned)
+- IONQ: fundamentals fetch failed (no price data returned)
+- ISRG: fundamentals fetch failed (no price data returned)
+- KRMN: fundamentals fetch failed (no price data returned)
+- KTOS: fundamentals fetch failed (no price data returned)
+- LAW: fundamentals fetch failed (no price data returned)
+- LEU: fundamentals fetch failed (no price data returned)
+- LIN: fundamentals fetch failed (no price data returned)
+- LLY: fundamentals fetch failed (no price data returned)
+- LRCX: fundamentals fetch failed (no price data returned)
+- LULU: fundamentals fetch failed (no price data returned)
+- LUNR: fundamentals fetch failed (no price data returned)
+- MA: fundamentals fetch failed (no price data returned)
+- META: fundamentals fetch failed (no price data returned)
+- MOD: fundamentals fetch failed (no price data returned)
+- MSFT: fundamentals fetch failed (no price data returned)
+- NET: fundamentals fetch failed (no price data returned)
+- NOW: fundamentals fetch failed (no price data returned)
+- NVDA: fundamentals fetch failed (no price data returned)
+- NVO: fundamentals fetch failed (no price data returned)
+- OKLO: fundamentals fetch failed (no price data returned)
+- ONDS: fundamentals fetch failed (no price data returned)
+- ONT: fundamentals fetch failed (no price data returned)
+- ORA: fundamentals fetch failed (no price data returned)
+- PANW: fundamentals fetch failed (no price data returned)
+- POWL: fundamentals fetch failed (no price data returned)
+- QBTS: fundamentals fetch failed (no price data returned)
+- QQQ: fundamentals fetch failed (no price data returned)
+- RCAT: fundamentals fetch failed (no price data returned)
+- RDW: fundamentals fetch failed (no price data returned)
+- RGTI: fundamentals fetch failed (no price data returned)
+- RKLB: fundamentals fetch failed (no price data returned)
+- RPD: fundamentals fetch failed (no price data returned)
+- S: fundamentals fetch failed (no price data returned)
+- SATL: fundamentals fetch failed (no price data returned)
+- SDGR: fundamentals fetch failed (no price data returned)
+- SERV: fundamentals fetch failed (no price data returned)
+- SMH: fundamentals fetch failed (no price data returned)
+- SMR: fundamentals fetch failed (no price data returned)
+- SNOW: fundamentals fetch failed (no price data returned)
+- SOFI: fundamentals fetch failed (no price data returned)
+- SOUN: fundamentals fetch failed (no price data returned)
+- SPGI: fundamentals fetch failed (no price data returned)
+- SPY: fundamentals fetch failed (no price data returned)
+- SYM: fundamentals fetch failed (no price data returned)
+- TENB: fundamentals fetch failed (no price data returned)
+- THRM: fundamentals fetch failed (no price data returned)
+- TSLA: fundamentals fetch failed (no price data returned)
+- TSM: fundamentals fetch failed (no price data returned)
+- TTMI: fundamentals fetch failed (no price data returned)
+- TWST: fundamentals fetch failed (no price data returned)
+- TYL: fundamentals fetch failed (no price data returned)
+- UNH: fundamentals fetch failed (no price data returned)
+- UPST: fundamentals fetch failed (no price data returned)
+- USAR: fundamentals fetch failed (no price data returned)
+- V: fundamentals fetch failed (no price data returned)
+- VGT: fundamentals fetch failed (no price data returned)
+- VKTX: fundamentals fetch failed (no price data returned)
+- VOYG: fundamentals fetch failed (no price data returned)
+- VRT: fundamentals fetch failed (no price data returned)
+- VRTX: fundamentals fetch failed (no price data returned)
+- VUG: fundamentals fetch failed (no price data returned)
+- XLK: fundamentals fetch failed (no price data returned)
+- XOM: fundamentals fetch failed (no price data returned)
+- YOU: fundamentals fetch failed (no price data returned)
+- ZENA: fundamentals fetch failed (no price data returned)
