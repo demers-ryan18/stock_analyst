@@ -1,7 +1,7 @@
 {
   "status": "active",
   "cash": 74.54,
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "holdings": [
     {
       "ticker": "CRDO",
@@ -9,8 +9,8 @@
       "cost_basis_per_share": 270.52,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no new CRDO-specific news found dated 12/22-12/23; a WSJ report (~12/4, previously unlogged) that OpenAI is falling behind internal Q4 revenue targets hit CRDO alongside ALAB/Navitas/SiTime as sector-wide AI-capex-doubt, not a CRDO-specific driver. The 12/1 Q2 FY27 results (+101.5% revenue growth) remain the latest fundamental catalyst. Return at -64.2% (from -62.7% on 12/21). Position ~3.5%. Note: Yahoo Finance fundamentals API had a full provider-side outage today (prices fine) -- this review relied on price + news only, no fundamentals-based flags computable.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: conflicting intraday price reports for 12/23 (some show +3.9%, others -1.5%) but no company-specific catalyst found either way; no new fundamental/customer/guidance news dated 12/23-12/24. The 12/4 WSJ OpenAI-Q4-shortfall sector readacross (also hitting ALAB/Navitas/SiTime) and the 12/1 Q2 FY27 results (+101.5% revenue growth) remain the latest substantive items. Return at -65.2% (from -64.2% on 12/23). Position ~3.4%. Fundamentals data outage continues (2nd consecutive day) -- price-only review.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -19,8 +19,8 @@
       "cost_basis_per_share": 127.51,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD: no new DUOL-specific news found dated 12/22-12/23; the 12/11 JPMorgan upgrade remains the latest confirmed catalyst (an undated DA Davidson Neutral->Buy upgrade, $160 PT, also surfaced but its date couldn't be confirmed). EARNINGS_DECLINING flag remains the known deliberate Max-tier-sunset/AI-reinvestment story. Return at +32.4% (from +39.1% on 12/21 -- pulled back with the broader market, no DUOL-specific driver found). Position ~12.8%. Fundamentals data outage today (see CRDO note) -- opportunity-bucket % not computable this run (market cap unavailable); last known reading was 19.75% of the 20% cap as of 12/21, carried forward for reference only, no trim made since the cap can't be re-verified today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new DUOL-specific news dated 12/23-12/24; 12/11 JPMorgan upgrade ($200 PT) and a Jefferies PT raise to $220 (date imprecise, Hold maintained) remain the latest items. EARNINGS_DECLINING flag remains the known deliberate Max-tier-sunset/AI-reinvestment story. Return at +32.5% (from +32.4% on 12/23). Position ~12.8%. Fundamentals outage continues -- opportunity-bucket % still not computable (market cap unavailable); last verified reading 19.70% as of 12/18, carried forward for reference only.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -29,8 +29,8 @@
       "cost_basis_per_share": 79.32,
       "date_added": "2026-08-30",
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss: no news dated exactly 12/22-12/23, but two new items surfaced this pass -- a $29M pretraining-deal win (~12/19) and a separate report that a historically leading customer recently ended a sizable program, sharpening the known customer-concentration risk (~73% of 9-month 2026 revenue from top 2 customers). Mixed signal (new business win vs. a lost program) rather than a clean thesis-break; no confirmed date/magnitude on the lost-program item. One analyst downgrade in the past month, zero upgrades. Return at -60.1% (from -58.0% on 12/21). Position ~0.9%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no news dated specifically 12/23-12/24; the $29M pretraining deal previously logged is now confirmed dated ~12/19 (plus an ~$18M Q4 expansion, ~$47M combined, with that customer becoming INOD's largest Q3 account) -- already known, not a new catalyst. The customer-concentration/lost-program risk (~73% of 9-month 2026 revenue from top 2 customers) remains an open, unresolved fundamental risk, not newly worsened. Return at -60.0% (from -60.1% on 12/23). Position ~0.9%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -39,8 +39,8 @@
       "cost_basis_per_share": 323.17,
       "date_added": "2026-08-30",
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new VRT-specific news found dated 12/22-12/23; could not corroborate the previously-logged '12/12 Wolfe downgrade' as a 2026 event this pass (search kept surfacing a December-2025 Wolfe action instead) -- flagging the date for internal reconciliation, not treating as a new catalyst either way. Fundamentals otherwise strong and unchanged per last confirmed data (+61.2% revenue growth, +91.2% earnings growth). Return at -42.2% (from -39.6% on 12/21). Position ~7.0%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no new VRT-specific news dated 12/23-12/24. Data-hygiene fix: the previously-logged '12/12 Wolfe downgrade' is now confirmed via multiple sources to be a December 2025 event (Wolfe buy->Peerperform, no PT), not 2026 -- dropped from the active catalyst list as stale/mis-dated. Other analyst actions found (none new this window): Citi cut PT to $275 from $362 (12/14), Baird downgraded to Neutral/$200 PT (11/23), Evercore cut PT to $275 (11/24) -- recent ~6% weakness (~12/15-16) attributed to sector-wide AI-capex/chip-export-legislation sentiment, not VRT-specific. Fundamentals otherwise strong and unchanged per last confirmed data (+61.2% revenue growth, +91.2% earnings growth). Return at -42.6% (from -42.2% on 12/23). Position ~6.9%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -49,8 +49,8 @@
       "cost_basis_per_share": 337.63,
       "date_added": "2026-08-31",
       "sector": "Communication Services",
-      "thesis": "HOLD: no new GOOGL-specific news confirmed dated exactly 12/22-12/23; a 12/21 Fool piece revisiting the already-known 12/16 $1B FTC children's-privacy settlement was the closest item (commentary, not new). The regulatory overhang remains open but unresolved (House Democrats' 12/1 letter to DOJ/FTC re: AI-bundling-in-schools, a related 12/2 securities class action) -- not new since 12/21, still a background risk to track. Revenue growth stays strongly positive per last confirmed data (+24.7%). Return at -14.3% (from -14.1% on 12/21). Position ~14.2%, still under the 15% cap. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new GOOGL-specific news dated specifically 12/23-12/24. New item surfaced (dated 12/16, just outside the prior window but not previously logged): four states sued Alphabet/Google seeking to halt training/release of high-risk AI models pending independent safety review -- adds to the open regulatory overhang (FTC children's-privacy settlement, House Dem letter, securities class action). Revenue growth stays strongly positive per last confirmed data (+24.7%). Return at -13.3% (from -14.3% on 12/23). Position ~14.3%, still under the 15% cap. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -59,8 +59,8 @@
       "cost_basis_per_share": 260.16,
       "date_added": "2026-08-31",
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no new AMZN-specific negative news dated 12/22-12/23; a 12/23 report notes Amazon's Anthropic stake is now worth ~$281B (~9.5% of AMZN's market cap), a positive unrealized mark-up, not an operating catalyst. An unconfirmed-date report of a NYC delivery-ops bill Amazon says would force relocation of delivery operations is a watch item, not yet dated/confirmed. TD Cowen's top-2027-pick call persists. Return at +5.0% (from +3.6% on 12/21). Position ~14.5%, still under the 15% cap. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new AMZN-specific negative news dated 12/23-12/24. Resolved watch item: the NYC 'Delivery Protection Act' (previously an unconfirmed-date watch item) is confirmed passed by City Council 12/17 (41-8) -- bars Amazon from controlling third-party-driver routes/discipline but drops the direct-hire mandate; most provisions take effect ~360 days after enactment -- a known, already-priced item now, not new. The ~$281B/9.5%-of-market-cap Anthropic-stake figure from 12/23 could not be independently re-confirmed this pass (older sources suggest ~14.7% per Anthropic's IPO prospectus) -- flagged, not retracted. TD Cowen's top-2027-pick call persists. Return at +5.4% (from +5.0% on 12/23). Position ~14.5%, still under the 15% cap. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -69,8 +69,8 @@
       "cost_basis_per_share": 159.93,
       "date_added": "2026-08-31",
       "sector": "Energy",
-      "thesis": "HOLD: no new negative XOM-specific news dated 12/22-12/23; shares rose both days (12/22 +1.8-2%, 12/23 +0.26%) on continued Papua LNG FID (12/17) follow-through plus sector rotation into energy, with oil easing on 12/23 after Trump said no immediate Iran military action -- ordinary oil-macro tailwind, thesis unchanged. Return at -0.5% (from -2.5% on 12/21). Position ~12.1%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new negative XOM-specific news dated 12/23-12/24. Papua LNG FID (ExxonMobil+TotalEnergies+Santos, ~$13.85B, ~6 Mtpa, 2031 startup, XOM 34.1% stake) confirmed dated 12/17, plus 2027 guidance (~5 MMboe/d, $28-30B capex, $20B buybacks) around the same date -- both already known, not new. A 'sector rotation into energy' framing from 12/23 could not be independently re-confirmed. Return at +0.1% (from -0.5% on 12/23). Position ~12.1%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -79,8 +79,8 @@
       "cost_basis_per_share": 69.94,
       "date_added": "2026-09-01",
       "sector": "Financial Services",
-      "thesis": "HOLD: no new AFRM-specific news dated 12/22-12/23; 12/22 saw AFRM close -1.58% while the broader market also fell (S&P -0.42%, Nasdaq -1.08%), tracking the market rather than any company-specific item -- stock still +~16% over the trailing month. The Amazon BNPL 5-year renewal (~12/16), FDIC approval, and RBC/Wells Fargo upgrades remain the operative bull case. Return at -1.4% (from -3.1% on 12/21). Position ~6.3%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new AFRM-specific news dated 12/23-12/24. New macro context: Congress passed sweeping AI-chip/chipmaking-equipment export curbs targeting China (MATCH Act + Chip Security Act bundle) on ~12/22, hitting semiconductors hard and plausibly contributing to broader 12/22-12/23 tech/growth-stock weakness (indirect read-across to rate-sensitive fintechs via general risk-off, not AFRM-specific). Amazon BNPL renewal, FDIC approval, RBC/Wells Fargo upgrades remain the operative bull case. Return at -1.6% (from -1.4% on 12/23). Position ~6.2%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -89,8 +89,8 @@
       "cost_basis_per_share": 223.84,
       "date_added": "2026-09-01",
       "sector": "Technology",
-      "thesis": "HOLD: no new DDOG-specific news dated 12/22-12/23 beyond continued price weakness (-3.77% on 12/22, underperforming the broader market that session) -- this still reads as continuation of the already-known large-AI-customer usage-cut overhang (first disclosed ~12/11) plus broader software-sector weakness, not a fresh deterioration. The 12/1 Gartner Cloud/AI Financial Mgmt Leader placement remains the latest substantive positive item. Return at -12.8% (from -8.8% on 12/21). Position ~3.8%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new DDOG-specific news dated 12/23-12/24. Mizuho trimmed its PT to $275 from $310 (~12/16, kept Outperform) reiterating the already-known large-AI-customer usage-cut overhang (first disclosed ~12/11), not a new negative. Continued weakness plausibly reflects the broader AI-chip-export-legislation selloff (see AFRM note) layered on existing software-sector weakness. 12/1 Gartner Cloud/AI Financial Mgmt Leader placement remains the latest positive item. Return at -12.1% (from -12.8% on 12/23). Position ~3.9%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -99,8 +99,8 @@
       "cost_basis_per_share": 1160.0,
       "date_added": "2026-09-01",
       "sector": "Healthcare",
-      "thesis": "HOLD: no new LLY-specific news dated 12/22-12/23; shares pulled back modestly from the 12/21 level with no new catalyst identified (plausibly macro/profit-taking after the recent Innovation Day/approval-driven run-up). The 12/14-16 EU Foundayo (orforglipron) approval and 12/17 Novo Nordisk Glemway FDA approval (competitive, not thesis-breaking) remain the latest confirmed items. Return at +14.6% (from +13.3% on 12/21). Position ~5.1%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new LLY-specific news dated 12/23-12/24; shares essentially flat, no new catalyst identified. 12/14-16 EU Foundayo (orforglipron) approval and 12/17 Novo Nordisk Glemway FDA approval (competitive, launch expected early January) remain the latest confirmed items. Return at +16.4% (from +14.6% on 12/23). Position ~5.1%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -109,8 +109,8 @@
       "cost_basis_per_share": 17.05,
       "date_added": "2026-09-01",
       "sector": "Financial Services",
-      "thesis": "HOLD: no new SOFI-specific negative catalyst found dated 12/22-12/23; continues to track the broader rate-sensitive-financials selloff rather than any company-specific issue. BofA's 12/10 upgrade and Barclays' raised $28 PT (Equal Weight) remain the latest analyst items; fundamentals remain strong per last confirmed data (+43.9% revenue growth). Return at -22.0% (from -23.4% on 12/21). Position ~2.6%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new SOFI-specific negative catalyst found dated 12/23-12/24; continues to track the broader rate-sensitive-financials selloff (stock ~-26% from 11/11 highs as of 12/16 per secondary sources, plus a $1.5B convertible-notes offering and routine insider-sale filings earlier in December). No signs of fundamental deterioration -- record Q3 revenue ($1.39B, +43.9% growth per last confirmed data) is the operative counter-narrative to the price action. BofA's 12/10 upgrade and Barclays' raised $28 PT remain the latest analyst items. Return at -21.6% (from -22.0% on 12/23). Position ~2.6%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -119,8 +119,8 @@
       "cost_basis_per_share": 779.16,
       "date_added": "2026-09-01",
       "sector": "Industrials",
-      "thesis": "HOLD, back above the -25% stop-loss line: no new fundamental deterioration found dated 12/22-12/23, but two law firms (Robbins LLP; Robbins Geller Rudman & Dowd) filed 12/23-dated lead-plaintiff solicitation notices for an already-filed securities-fraud class action (class period 1/29/26-12/9/26) alleging CAT overstated AI-datacenter-driven demand and understated dealer inventory reductions -- standard plaintiff-firm solicitation following an already-filed suit, not a new admission or finding, but the underlying allegation is thesis-relevant (CAT's recent re-rating partly rode the AI-datacenter capex narrative) and stays open/unresolved. Stock has round-tripped back above the stop-loss threshold as part of a broader rebound from the ~mid-Dec AI-datacenter-buildout selloff (Nscale financing-pause triggered); Jefferies/Barclays call the pullback a buying opportunity (consensus PT ~$807). Flagged for closer monitoring next cycle given the live litigation, not actioned today. Return at -24.7% (from -25.4% on 12/21). Position ~2.5%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still just inside the stop-loss line: no new fundamental deterioration found dated 12/23-12/24. Additional plaintiff-side law firms (Gainey McKenna & Egleston, SBS Law, Kaplan Fox) issued 12/22-dated lead-plaintiff solicitation notices for the same already-filed securities-fraud class action (class period 1/29/26-12/9/26, N.D. Texas; lead-plaintiff deadline reported as 2/19/27) -- same pattern as the 12/23-logged Robbins LLP/Robbins Geller notices, standard plaintiff-firm solicitation marketing, not a new legal development or finding. No CAT-specific guidance cut, dealer-inventory disclosure, or downgrade found this window. Jefferies/Barclays' 'buying opportunity' call (consensus PT ~$807) stands unchallenged. Return at -24.4% (from -24.7% on 12/23, back closer to but still inside the -25% stop-loss line). Position ~2.5%. Flagged for continued close monitoring given the live litigation and proximity to the stop-loss line. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -129,8 +129,8 @@
       "cost_basis_per_share": 25.89,
       "date_added": "2026-09-09",
       "sector": "Financial Services",
-      "thesis": "HOLD, still past stop-loss: no new UPST-specific negative catalyst found dated 12/22-12/23; continues to track the broader fintech-lender/rate-sensitive selloff (BofA's 12/16 PT cut to $21, SOFI/UPST both down over the trailing month) rather than any new company-specific issue, with three insiders reported buying since November as a mild offsetting signal. Nov 3 guidance cut (FY26 revenue ~$1.35B) remains the last fundamental catalyst; December originations due early January. Return at -29.5% (from -28.6% on 12/21). Position ~1.3%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no new UPST-specific negative catalyst found dated 12/23-12/24; recent analyst actions (Needham's 12/3 PT cut to $28 kept Buy, BofA's 12/16 cut to $21) reiterate existing caution rather than new deterioration. Continued weakness reads as the same rate-sensitive-lender pressure hitting SOFI/AFRM, not UPST-specific. December originations (next real fundamental checkpoint) still due early January. Return at -29.0% (from -29.5% on 12/23). Position ~1.4%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -139,8 +139,8 @@
       "cost_basis_per_share": 140.8,
       "date_added": "2026-09-09",
       "sector": "Industrials",
-      "thesis": "HOLD: no new AVAV-specific news dated 12/22-12/23; prior catalysts remain intact and are in fact stronger than previously logged -- the FQ2 beat (~12/9, revenue $549.5M +16.3% YoY vs. $504.68M consensus, adj. EPS $0.89 vs. ~$0.46 est.) drove a double-digit stock jump, alongside the 12/15 P550 MOSA verification completion and new contract wins ($12.93M Air Force LOCUST X3 laser, ~12/7; BlueHalo's $99.8M Air Force LOBO IDIQ, ~12/2). Return at -2.4% (from +1.8% on 12/21 -- modest pullback, no negative driver found). Position ~1.7%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new AVAV-specific news dated 12/23-12/24; prior catalysts remain intact (FQ2 beat ~12/9, revenue $549.5M +16.3% YoY vs $504.68M consensus, adj. EPS $0.89 vs ~$0.46 est.; 12/15 P550 MOSA verification; new contract wins). Some stale pre-FQ2-beat price-target cuts (Jefferies $204 9/16, BofA $185 9/11) surfaced but are superseded by the beat. Return at -3.8% (from -2.4% on 12/23). Position ~1.6%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -149,8 +149,8 @@
       "cost_basis_per_share": 172.05,
       "date_added": "2026-09-17",
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: Samsung merger agreement (~$267.35/share cash, ~$14.5B) confirmed unchanged as of 12/22-12/23 -- no update to deal terms, price, or timeline found across multiple sources; still pending shareholder vote (2/3 majority), HSR, and CFIUS clearance, targeted to close mid-2027. Pre-close arb thesis intact. Return at +47.4% (from +46.7% on 12/21). Position ~0.9%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: Samsung merger agreement (~$267.35/share cash, ~$14.5B) confirmed unchanged as of 12/23-12/24 -- no update to deal terms or timeline (mid-2027 target) found across multiple sources; one aggregator page (Quartr) surfaced a confusing/stale reference to the unrelated THRM Reverse-Morris-Trust spin-off under the same MOD name-change history -- flagged as likely aggregator confusion, not a new development; the cash-merger terms remain what's corroborated by primary-sounding sources. Pre-close arb thesis intact, still pending shareholder vote, HSR, and CFIUS clearance. Return at +46.8% (from +47.4% on 12/23). Position ~0.9%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -159,8 +159,8 @@
       "cost_basis_per_share": 7.39,
       "date_added": "2026-09-18",
       "sector": "Technology",
-      "thesis": "HOLD: no news dated exactly 12/22-12/23; return deepened back to -36.4% (from -30.3% on 12/21) despite a positive, confirmed catalyst in between -- a 12/17 Army IDIQ award (up to $500M ceiling, not guaranteed) to subsidiary DZYNE for counter-drone systems, won competitively against 76 bids (Oppenheimer called it a 'massive win'). No negative company-specific news found to explain the renewed slide; reads as a reversal of the 12/17 pop back toward broader small-cap/opportunity-tier risk-off (shared with other data-center/defense-adjacent names this week) rather than a fresh negative catalyst. Position ~0.5%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no news dated specifically 12/23-12/24; return improved to -30.0% (from -36.4% on 12/23), apparently reversing some of yesterday's unexplained slide -- still no company-specific catalyst identified for either the slide or this rebound, reads as continued small-cap/opportunity-tier volatility. The 12/17 DZYNE Army IDIQ award (up to $500M ceiling, won competitively against 76 bids) remains the latest confirmed catalyst and doesn't look thesis-breaking -- if anything it supports the counter-drone business's competitive position. Position ~0.6%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -169,8 +169,8 @@
       "cost_basis_per_share": 69.89,
       "date_added": "2026-09-21",
       "sector": "Industrials",
-      "thesis": "HOLD: no new RKLB-specific news confirmed dated 12/22-12/23; the 12/15 102nd Electron launch (100% mission-success record intact) remains the latest confirmed item. One secondary source referenced Rocket Lab 'completing' its $5.9B Iridium acquisition in a week-ending-12/18 roundup -- unconfirmed by a primary source this pass, flagged for direct verification against Rocket Lab's investor-relations page next cycle rather than relied on. Return at -17.9% (from -12.6% on 12/21 -- deepened with no identified company-specific driver, reads as sector beta). Position ~1.2%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new RKLB-specific news dated specifically 12/23-12/24, but an important update resolves a 12/23 open item -- the $5.9B Iridium acquisition is now CONFIRMED CLOSED (~12/17, roughly six months ahead of schedule), corroborated by multiple independent outlets (Breaking Defense, GPS World, Runway Girl Network, Virginia Business) referencing Rocket Lab's own press release/8-K; Iridium's 66-satellite LEO constellation now folds into Rocket Lab, with Iridium CEO Matt Desch staying on temporarily for integration. Could not independently pull the SEC EDGAR 8-K directly (sandbox DNS restriction) -- a primary-source double-check is still worthwhile next cycle. 12/15 102nd Electron launch (100% mission-success record) also stands. A clear positive, now-confirmed catalyst. Return at -19.2% (from -17.9% on 12/23 -- deepened further despite the positive news, reads as continued sector beta). Position ~1.2%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -179,8 +179,8 @@
       "cost_basis_per_share": 46.97,
       "date_added": "2026-09-22",
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no new KTOS-specific news found dated 12/22-12/23; the 12/14 ~$200M additional hypersonics/national-security funding remains the latest confirmed item (company has said no further detail will be given for competitive/security reasons). Return at -27.8% (from -26.0% on 12/21). Position ~0.4%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no new KTOS-specific news found dated 12/23-12/24; the 12/14 ~$200M additional hypersonics/national-security funding remains the latest confirmed item (company says no further detail for competitive/security reasons). No fundamental deterioration found -- nothing suggests program cancellation, contract loss, or negative guidance. Return at -28.5% (from -27.8% on 12/23). Position ~0.4%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -189,8 +189,8 @@
       "cost_basis_per_share": 371.29,
       "date_added": "2026-09-23",
       "sector": "Healthcare",
-      "thesis": "HOLD: no new UNH-specific news dated 12/22-12/23; the mixed 12/15-16 2027 guidance (EPS slightly ahead, revenue/membership/Optum below expectations) and the pre-guidance DOJ Medicare Advantage case dismissal remain the latest items, both already priced in (stock barely moved on the guidance day). Minor items also surfaced this pass: a $2M CMS fine over MA out-of-pocket charges and the sale of Chile/Colombia insurance/hospital businesses to Patria Investments (South America exit) -- both immaterial/non-thesis-breaking. Return at -6.7% (from -6.1% on 12/21). Position ~0.7% (small). Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new UNH-specific news dated 12/23-12/24; most recent datable items remain the already-known 12/15-16 2027 guidance/DOJ-case-dismissal plus the minor $2M CMS fine and Chile/Colombia divestiture to Patria. Return at -5.6% (from -6.7% on 12/23). Position ~0.7% (small). Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -199,8 +199,8 @@
       "cost_basis_per_share": 6.17,
       "date_added": "2026-09-25",
       "sector": "Industrials",
-      "thesis": "HOLD, still past stop-loss: no news found explaining today's deepened move (-54.9%, from -50.1% on 12/21) -- the 12/10 $13M in-orbit NewSat deal remains the latest confirmed item, with no negative catalyst identified. Given this is a thin, illiquid micro-cap and the move size has no corroborating news, some of the drawdown may reflect illiquidity/quote noise rather than a fundamental signal; token-sized position (~0.1%), not actioned on unconfirmed data. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no company-specific news dated 12/23-12/24 found; secondary sources attribute SATL's broader December slide to sector-wide AI-stock weakness (the 12/4 WSJ OpenAI-Q4-shortfall report hitting AI-adjacent small-caps broadly) rather than anything Satellogic-specific. The 12/10 $13M in-orbit NewSat deal remains the latest confirmed positive item. Thin, illiquid micro-cap -- some of the drawdown may reflect quote noise rather than fundamental signal; token-sized position, not actioned on unconfirmed data. Return at -56.1% (from -54.9% on 12/23). Position ~0.2%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -209,8 +209,8 @@
       "cost_basis_per_share": 312.39,
       "date_added": "2026-10-01",
       "sector": "Industrials",
-      "thesis": "HOLD: no new negative GE-specific news dated 12/22-12/23; the known GE9X mid-seal-fix validation-test failure (~12/13-14, previously unlogged specifics) remains the key unresolved program risk clouding the 777-9's targeted 2027 entry-into-service (Boeing fell >5% on the news; GE pivoting to an alternate seal design with Lufthansa still expecting summer 2027 delivery) -- a known, recurring GE9X durability issue first flagged Feb 2026 that the market has repeatedly priced through; GE's ~$170B services/aftermarket backlog is unaffected. Stock rebounded +2.29% on 12/19 with the broader market. Return at +14.0% (from +11.8% on 12/21). Position ~0.6%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new GE-specific news dated 12/23-12/24; no update located on the GE9X mid-seal-fix validation-test issue beyond the already-known ~12/13-14 item -- a known, recurring durability risk the market has repeatedly priced through. GE's ~$170B services/aftermarket backlog unaffected. Return at +15.3% (from +14.0% on 12/23). Position ~0.6%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -219,8 +219,8 @@
       "cost_basis_per_share": 346.25,
       "date_added": "2026-10-14",
       "sector": "Technology",
-      "thesis": "HOLD: no new AVGO-specific news dated 12/22-12/23; an undated JPMorgan note naming AVGO (with Texas Instruments) a top 2027 semiconductor pick surfaced but couldn't be date-confirmed. Broader context: a sector-wide AI-infrastructure/data-center financing selloff (Nscale financing-pause headlines, rate-hike worries) has been running since ~12/10, likely explaining any recent volatility rather than company-specific news. 12/9 beat-and-raise thesis and the raised dividend remain intact. Return at +15.4% (from +15.5% on 12/21). Position ~2.5%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new AVGO-specific news dated 12/23-12/24. An undated JPMorgan note naming AVGO a top 2027 semiconductor pick remains unconfirmed by date. The newly-passed AI-chip/chipmaking-equipment export-curb legislation (MATCH Act + Chip Security Act, ~12/22) is a fresh sector-wide overhang worth tracking for semis broadly, though no AVGO-specific impact assessment found yet. 12/9 beat-and-raise thesis and raised dividend remain intact. Return at +15.1% (from +15.4% on 12/23). Position ~2.5%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -229,8 +229,8 @@
       "cost_basis_per_share": 290.06,
       "date_added": "2026-10-21",
       "sector": "Technology",
-      "thesis": "HOLD, still past stop-loss, deepened further: no news dated exactly 12/22-12/23, but this pass confirmed the specific driver of the ongoing slide -- Marvell CEO Matt Murphy said on Marvell's 12/1 earnings call there is 'no longer a market' for dedicated UALink switches, with lead customers shifting to Ethernet-based scale-up networking (ALAB -10.1% on 12/2 on this). This sharpens the previously-flagged Marvell/UALink-to-Ethernet competitive overhang from a vague unresolved item into a specific, sourced competitive threat -- the most thesis-relevant finding of today's review, though it's already three weeks old and arguably priced in; ALAB's retimer/controller/fabric-chip business is a separate product line Marvell's comment doesn't directly address. Next checkpoint is ALAB's ~Feb 2027 earnings. Return at -26.9% (from -22.6% on 12/18, newly past stop-loss). Position ~0.7%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD, still past stop-loss: no news dated specifically 12/23-12/24; nothing thesis-breaking found -- no new fundamental/product/customer deterioration, no confirmed new downgrade dated to this window (various analyst PTs found -- Stifel $460, RBC $400, Evercore $297, Barclays lift -- are all undated/earlier-2026, not confirmable to this window). The Marvell/UALink-to-Ethernet competitive readacross from Marvell's 12/1 earnings call remains the only confirmed negative driver (ALAB -10.1% on 12/2); current weakness looks like continued sector-wide beta (now compounded by the new chip-export-legislation overhang) rather than fresh deterioration. Next checkpoint ~Feb 2027 earnings. Return at -28.6% (from -26.9% on 12/23, deepened further). Position ~0.8%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -239,8 +239,8 @@
       "cost_basis_per_share": 28.7,
       "date_added": "2026-10-01",
       "sector": "Consumer Cyclical",
-      "thesis": "HOLD: no THRM-specific news found for all of December, confirmed again this pass; correcting a prior framing -- the Modine Performance Technologies/Gentherm combination (Reverse Morris Trust) already closed 10/1/2026, a resolved past event rather than a pending catalyst. 10/22 Q3 results remain the latest substantive item. Return at -0.5% (from -1.9% on 12/21). Position ~0.0% (token-sized spin-off holding). Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no THRM-specific news found for all of December, confirmed again this pass including 12/23-12/24. 10/22 Q3 results remain the latest substantive item. Return at -1.4% (from -0.5% on 12/23). Position ~0.0% (token-sized spin-off holding). Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -249,8 +249,8 @@
       "cost_basis_per_share": 11.24,
       "date_added": "2026-12-03",
       "sector": "Industrials",
-      "thesis": "HOLD: no new LUNR-specific news dated 12/22-12/23; the drawdown to -10.1% (from -0.4% on 12/21, the largest unexplained move among the smaller holdings) has no identified catalyst, plausibly small-cap/space-sector beta or profit-taking after a run of contract-driven rallies. A secondary source referenced a 11/9 NASA CLPS 2 contract selection (up to $10B ceiling across awardees) that may overlap with or be distinct from the previously-logged Nov 3 FALCON-RADAR mission selection -- dates/sources conflicted, flagged for internal reconciliation next cycle rather than treated as new. 11/23 START space-nuclear design review remains confirmed. Position ~0.5%; worth a closer look next review if the drawdown persists without a catalyst. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new LUNR-specific news dated 12/23-12/24. Reconciled the previously-flagged FALCON-RADAR/CLPS-2 date conflict: these are two separate, non-overlapping NASA awards -- FALCON-RADAR (dated 11/3) is a NASA/JPL Earth-science mission (IM supplying the IM-300 spacecraft bus/mission integration, launch NET 2029, terms undisclosed), while CLPS 2 (~11/9) is NASA's next-generation lunar-delivery services contract vehicle (combined ceiling up to $10B across all awardees, up to $15B with a 5-year option) -- distinct from both FALCON-RADAR and the 11/23 START space-nuclear design review. No catalyst identified for the continued drawdown; still reads as small-cap/space-sector beta or profit-taking. Return at -10.3% (from -10.1% on 12/23). Position ~0.5%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -259,8 +259,8 @@
       "cost_basis_per_share": 10.04,
       "date_added": "2026-12-15",
       "sector": "Technology",
-      "thesis": "HOLD: no new HLIT-specific news dated 12/22-12/23; the 12/7 Raymond James fireside chat remains the latest item, MediaKind divestiture/raised FY26 guidance thesis unchanged. One unnamed/undated analyst downgrade 'in the last month' was referenced in secondary coverage but couldn't be confirmed further. Return at +12.3% (from +12.6% on 12/21). Position ~0.6%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new HLIT-specific news dated 12/23-12/24; the 12/7 Raymond James fireside chat remains the latest item, MediaKind divestiture/raised FY26 guidance thesis unchanged. The previously-flagged 'unnamed analyst downgrade in the last month' remains unconfirmed/unresolved -- all downgrade/PT-cut data found (Jefferies to Hold, Barclays Equal Weight, Raymond James Outperform $14, Rosenblatt/Needham cuts) date to 2024/2025 or earlier-2025, not December 2026; flagging as still-unverified rather than assumed stale. Return at +11.3% (from +12.3% on 12/23). Position ~0.6%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     },
     {
@@ -269,8 +269,8 @@
       "cost_basis_per_share": 1217.41,
       "date_added": "2026-12-21",
       "sector": "Industrials",
-      "thesis": "HOLD: no new FIX-specific news dated 12/22-12/23; shares are down >20% from their all-time high per one source (as of 12/20), consistent with the same broader AI-infrastructure/data-center capex-sentiment selloff affecting AVGO/HLIT since ~12/10, not a FIX-specific negative item. Record backlog (~$17.8B) and Q3 fundamentals unchanged since the 12/21 purchase; no new Texas/data-center-concentration red flags beyond what was already documented. Return at -0.8% (unchanged from 12/21). Position ~0.8%. Fundamentals data outage today.",
-      "last_review": "2026-12-23",
+      "thesis": "HOLD: no new FIX-specific news dated 12/23-12/24. Additional confirmed context (not new, background only): the stock fell ~15% on 11/4/2026 after Democratic midterm wins fueled fears of state-level ballot measures restricting/banning data-center construction -- a second sector-wide headwind (political/siting risk) layered on top of the AI-infra-financing selloff running since ~12/10, both pre-existing and not new today. Record ~$17.8B backlog and strong Q3 beat (10/22) remain unchanged. Return at -2.1% (from -0.8% on 12/23). Position ~0.8%. Fundamentals outage continues.",
+      "last_review": "2026-12-24",
       "status": "active"
     }
   ]
